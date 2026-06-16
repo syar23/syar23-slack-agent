@@ -1,0 +1,1563 @@
+user_email,system,permission_level,granted_date
+marielewis@company.com,GitHub,Admin,2025-01-23
+marielewis@company.com,Zendesk,Read-only,2025-03-30
+marielewis@company.com,Notion,Can View,2025-03-02
+stephen.rogers@globalfirm.com,Slack,Guest,2025-11-29
+stephen.rogers@globalfirm.com,Kubernetes,edit,2023-06-19
+stephen.rogers@globalfirm.com,Linear,Viewer,2025-05-19
+philip.clark@softworks.com,Snowflake,SYSADMIN,2026-01-22
+doris.hamilton@company.com,Zendesk,Light Agent,2024-08-28
+doris.hamilton@company.com,AWS,ReadOnly,2025-07-02
+doris.hamilton@company.com,Jira,Project Lead,2023-12-08
+nancycollins@globalfirm.com,HubSpot,View Only,2024-07-16
+nancycollins@globalfirm.com,Tableau,Site Admin,2023-06-03
+nancycollins@globalfirm.com,GitHub,Maintain,2025-01-14
+nancycollins@globalfirm.com,Zoom,Basic,2023-11-24
+dylan.miller@softworks.com,Confluence,Space Admin,2023-03-13
+sophia_mills@softworks.com,Jira,Read-only,2025-01-11
+sophia_mills@softworks.com,PagerDuty,Manager,2026-03-07
+jeffrey_wallace@datainc.org,Zoom,Admin,2025-07-10
+mary_green@devteam.io,HubSpot,Admin,2025-12-20
+mary_green@devteam.io,Tableau,Explorer,2025-03-26
+mary_green@devteam.io,Jira,Read-only,2024-07-24
+brenda_flores@globalfirm.com,AWS,PowerUser,2025-10-19
+brenda_flores@globalfirm.com,Salesforce,Manager,2026-02-24
+anthony.white@devteam.io,Notion,Can Edit,2025-07-02
+carolyn_foster@datainc.org,Zoom,Basic,2025-10-02
+carolyn_foster@datainc.org,Figma,Admin,2023-09-09
+elizabeth.cole@softworks.com,Jira,Write,2025-06-30
+elizabeth.cole@softworks.com,Tableau,Site Admin,2024-10-16
+dennis_lee@softworks.com,Jira,Read-only,2024-09-06
+dennis_lee@softworks.com,Sentry,Manager,2023-12-23
+dennis_lee@softworks.com,Linear,Member,2025-11-07
+gabrielhunt@enterprise.net,AWS,PowerUser,2024-04-29
+gabrielhunt@enterprise.net,Datadog,Standard,2023-02-23
+deborah.weaver@techcorp.io,Sentry,Billing,2026-02-03
+deborah.weaver@techcorp.io,Linear,Admin,2023-06-26
+deborah.weaver@techcorp.io,HubSpot,Super Admin,2024-09-25
+amber.morris@startupxyz.com,Kubernetes,cluster-admin,2023-09-14
+amber.morris@startupxyz.com,CircleCI,Contributor,2023-06-01
+amber.morris@startupxyz.com,Snowflake,Read-only,2025-08-12
+amber.morris@startupxyz.com,Sentry,Member,2023-09-20
+cynthia_sanchez@devteam.io,Linear,Admin,2025-11-27
+cynthia_sanchez@devteam.io,Slack,Full Member,2024-09-14
+cynthia_sanchez@devteam.io,Confluence,Write,2023-11-28
+cynthia_sanchez@devteam.io,Snowflake,USERADMIN,2024-04-06
+cynthia_sanchez@devteam.io,GitHub,Read-only,2025-11-28
+peter.holmes@enterprise.net,Jira,Read-only,2023-09-14
+peter.holmes@enterprise.net,Notion,Can Edit,2025-12-28
+peter.holmes@enterprise.net,Datadog,Admin,2025-10-26
+jackross@globalfirm.com,Linear,Admin,2023-12-17
+jackross@globalfirm.com,Zoom,Basic,2024-11-22
+jonathanfernandez@techcorp.io,GitHub,Write,2026-03-17
+jonathanfernandez@techcorp.io,Salesforce,Manager,2023-03-04
+jonathanfernandez@techcorp.io,Jira,Project Lead,2026-01-22
+jonathanfernandez@techcorp.io,Zoom,Member,2024-09-10
+jonathanfernandez@techcorp.io,Notion,Can View,2024-05-16
+loganbaker@softworks.com,Figma,Admin,2025-06-19
+loganbaker@softworks.com,Tableau,Viewer,2025-09-18
+loganbaker@softworks.com,Jira,Project Lead,2024-02-22
+loganbaker@softworks.com,GitHub,Read-only,2023-10-22
+gary_adams@bigco.com,Zendesk,Agent,2025-01-28
+gary_adams@bigco.com,HubSpot,Super Admin,2024-10-15
+gary_adams@bigco.com,Okta,Admin,2025-08-13
+anna.stone@softworks.com,Notion,Can View,2024-05-22
+danielle.cruz@company.com,AWS,ReadOnly,2025-02-25
+danielle.cruz@company.com,GitHub,Maintain,2024-05-23
+william_gray@devteam.io,Zendesk,Light Agent,2024-01-24
+william_gray@devteam.io,Linear,Admin,2025-10-17
+thomasedwards@datainc.org,Tableau,Site Admin,2025-03-16
+thomasedwards@datainc.org,Kubernetes,view,2024-05-08
+thomasedwards@datainc.org,Figma,Admin,2024-12-23
+thomasedwards@datainc.org,Linear,Admin,2023-04-14
+thomasedwards@datainc.org,Salesforce,Standard User,2025-10-10
+benjamin_edwards@bigco.com,Kubernetes,view,2023-10-02
+benjamin_edwards@bigco.com,Figma,Editor,2025-01-19
+benjamin_edwards@bigco.com,Sentry,Billing,2025-01-19
+benjamin_edwards@bigco.com,Salesforce,Admin,2025-03-31
+benjamin_edwards@bigco.com,AWS,Admin,2026-03-13
+alan_cole@acme.org,Datadog,Standard,2025-10-29
+alan_cole@acme.org,HubSpot,View Only,2026-01-31
+alan_cole@acme.org,Sentry,Member,2023-09-01
+alan_cole@acme.org,Figma,Admin,2023-07-18
+alan_cole@acme.org,Jira,Project Lead,2025-02-03
+kimberlymorgan@softworks.com,Sentry,Manager,2025-11-08
+kimberlymorgan@softworks.com,HubSpot,View Only,2025-10-21
+kimberlymorgan@softworks.com,Confluence,Admin,2023-04-03
+shirleyporter@devteam.io,Confluence,Read-only,2025-08-28
+aaron.powell@globalfirm.com,Tableau,Explorer,2023-11-29
+aaron.powell@globalfirm.com,Confluence,Space Admin,2024-09-04
+aaron.powell@globalfirm.com,CircleCI,Viewer,2024-11-19
+aaron.powell@globalfirm.com,Linear,Viewer,2025-11-09
+aaron.powell@globalfirm.com,Zendesk,Read-only,2026-02-26
+sean.marshall@techcorp.io,Kubernetes,edit,2023-08-13
+sean.marshall@techcorp.io,Salesforce,Manager,2024-09-22
+sean.marshall@techcorp.io,HubSpot,Super Admin,2025-08-29
+markflores@acme.org,Linear,Viewer,2023-04-16
+markflores@acme.org,Zoom,Basic,2025-09-10
+markflores@acme.org,PagerDuty,Responder,2025-12-09
+nathan_gordon@techcorp.io,Okta,Admin,2023-02-08
+nathan_gordon@techcorp.io,Confluence,Space Admin,2024-10-04
+nathan_gordon@techcorp.io,PagerDuty,Manager,2023-11-07
+nathan_gordon@techcorp.io,GitHub,Maintain,2024-02-22
+nathan_gordon@techcorp.io,AWS,BillingOnly,2025-10-24
+heathergordon@bigco.com,Kubernetes,edit,2025-09-06
+heathergordon@bigco.com,GitHub,Maintain,2024-10-04
+heathergordon@bigco.com,Confluence,Write,2025-07-30
+heathergordon@bigco.com,CircleCI,Viewer,2024-12-02
+heathergordon@bigco.com,Datadog,Read-only,2024-12-26
+nicholasfreeman@company.com,Zoom,Admin,2024-07-25
+nicholasfreeman@company.com,Kubernetes,edit,2024-04-05
+nicholasfreeman@company.com,Datadog,Standard,2024-08-14
+louis_robinson@softworks.com,Kubernetes,view,2024-12-15
+louis_robinson@softworks.com,Zendesk,Light Agent,2024-08-12
+howard.meyer@enterprise.net,Linear,Viewer,2026-01-17
+emma_gonzales@acme.org,Okta,Super Admin,2024-08-12
+emma_gonzales@acme.org,HubSpot,Super Admin,2024-12-10
+emma_gonzales@acme.org,Confluence,Space Admin,2024-06-09
+emma_gonzales@acme.org,Figma,Viewer,2025-09-08
+jamespayne@startupxyz.com,Datadog,Standard,2026-02-25
+jamespayne@startupxyz.com,Sentry,Member,2023-10-09
+mia.rivera@softworks.com,Zoom,Basic,2024-05-05
+gabrielwood@softworks.com,GitHub,Write,2024-04-21
+gabrielwood@softworks.com,CircleCI,Admin,2023-07-25
+ronald.flores@enterprise.net,Zendesk,Admin,2026-02-01
+ronald.flores@enterprise.net,Kubernetes,admin,2025-04-13
+ronald.flores@enterprise.net,AWS,BillingOnly,2025-09-04
+ronald.flores@enterprise.net,Confluence,Write,2024-08-11
+noahmendoza@company.com,Figma,Viewer,2026-03-21
+noahmendoza@company.com,GitHub,Write,2025-12-31
+noahmendoza@company.com,Jira,Admin,2023-12-25
+samuel.ford@company.com,Slack,Full Member,2024-08-15
+samuel.ford@company.com,GitHub,Admin,2023-01-19
+samuel.ford@company.com,Okta,Read-only,2026-03-09
+samuel.ford@company.com,Kubernetes,cluster-admin,2024-11-17
+patrick.brooks@globalfirm.com,Tableau,Viewer,2023-10-02
+patrick.brooks@globalfirm.com,Sentry,Billing,2024-07-12
+patrick.brooks@globalfirm.com,CircleCI,Admin,2023-08-19
+kathleen.snyder@techcorp.io,Slack,Full Member,2023-01-29
+kathleen.snyder@techcorp.io,Tableau,Explorer,2024-08-27
+kathleen.snyder@techcorp.io,Notion,Full Access,2023-12-26
+alexismurray@techcorp.io,Okta,Help Desk Admin,2023-07-15
+alexismurray@techcorp.io,Snowflake,SYSADMIN,2023-10-15
+alexismurray@techcorp.io,CircleCI,Contributor,2024-10-24
+alexismurray@techcorp.io,Zendesk,Agent,2023-01-14
+alexismurray@techcorp.io,Jira,Read-only,2025-02-24
+howardallen@acme.org,Tableau,Explorer,2024-09-10
+howardallen@acme.org,Notion,Admin,2024-06-19
+megan_tucker@acme.org,PagerDuty,Manager,2024-09-20
+megan_tucker@acme.org,GitHub,Write,2025-04-10
+megan_tucker@acme.org,AWS,ReadOnly,2023-08-29
+ann.romero@devteam.io,HubSpot,Admin,2025-09-06
+ann.romero@devteam.io,PagerDuty,Responder,2025-07-20
+ann.romero@devteam.io,Linear,Viewer,2025-02-04
+noahherrera@globalfirm.com,Sentry,Manager,2023-06-17
+noahherrera@globalfirm.com,Kubernetes,view,2025-12-17
+noahherrera@globalfirm.com,Zoom,Basic,2025-01-10
+noahherrera@globalfirm.com,Datadog,Admin,2026-03-01
+helen_henderson@enterprise.net,GitHub,Write,2026-03-18
+christian.griffin@techcorp.io,Confluence,Admin,2024-02-25
+christian.griffin@techcorp.io,Slack,Multi-channel Guest,2023-07-06
+christian.griffin@techcorp.io,Zendesk,Read-only,2023-04-24
+christian.griffin@techcorp.io,CircleCI,Contributor,2023-09-28
+christian.griffin@techcorp.io,Tableau,Viewer,2025-07-24
+laura.taylor@enterprise.net,GitHub,Maintain,2024-06-05
+laura.taylor@enterprise.net,Sentry,Owner,2024-03-22
+laura.taylor@enterprise.net,Tableau,Site Admin,2023-04-03
+laura.taylor@enterprise.net,Figma,Editor,2024-12-06
+laura.taylor@enterprise.net,Salesforce,Admin,2026-01-13
+jordanfreeman@globalfirm.com,Jira,Project Lead,2023-03-06
+jeffreyjohnson@techcorp.io,Snowflake,Read-only,2025-02-05
+jeffreyjohnson@techcorp.io,Slack,Multi-channel Guest,2025-07-07
+jeffreyjohnson@techcorp.io,Confluence,Space Admin,2025-02-08
+abigail.thomas@globalfirm.com,Sentry,Manager,2024-12-13
+williamhughes@techcorp.io,Slack,Multi-channel Guest,2025-12-19
+jacob.howard@bigco.com,PagerDuty,Admin,2024-09-03
+jacob.howard@bigco.com,Salesforce,Manager,2026-01-20
+noahking@datainc.org,Sentry,Billing,2024-12-09
+noahking@datainc.org,Okta,Admin,2024-07-18
+noahking@datainc.org,PagerDuty,Responder,2023-08-20
+noahking@datainc.org,Zoom,Admin,2025-05-08
+megan_rogers@bigco.com,Salesforce,Admin,2025-07-03
+megan_rogers@bigco.com,PagerDuty,Admin,2024-05-16
+megan_rogers@bigco.com,Datadog,Read-only,2023-04-01
+megan_rogers@bigco.com,Jira,Project Lead,2025-06-17
+megan_rogers@bigco.com,AWS,PowerUser,2026-01-10
+timothyharris@techcorp.io,GitHub,Read-only,2024-04-24
+timothyharris@techcorp.io,Confluence,Read-only,2026-03-28
+henry_ross@devteam.io,Zendesk,Read-only,2024-09-07
+henry_ross@devteam.io,PagerDuty,Observer,2023-05-05
+henry_ross@devteam.io,Figma,Viewer,2023-12-25
+henry_ross@devteam.io,Confluence,Space Admin,2026-02-12
+henry_ross@devteam.io,Linear,Member,2023-04-07
+judith.wilson@techcorp.io,Okta,Help Desk Admin,2025-04-16
+judith.wilson@techcorp.io,CircleCI,Admin,2024-09-06
+judith.wilson@techcorp.io,Zendesk,Read-only,2024-01-12
+joyce.myers@techcorp.io,Kubernetes,view,2023-04-29
+joyce.myers@techcorp.io,PagerDuty,Manager,2025-05-03
+joyce.myers@techcorp.io,Linear,Viewer,2025-12-21
+joyce.myers@techcorp.io,Figma,Admin,2025-03-06
+joyce.myers@techcorp.io,Confluence,Write,2024-06-06
+deborah_carter@softworks.com,Zendesk,Read-only,2025-01-29
+deborah_carter@softworks.com,Jira,Admin,2026-01-01
+kimberly_hamilton@acme.org,GitHub,Maintain,2023-03-22
+kimberly_hamilton@acme.org,Notion,Admin,2024-01-21
+kyle_morgan@techcorp.io,Sentry,Member,2023-02-01
+kyle_morgan@techcorp.io,Datadog,Admin,2024-01-25
+kyle_morgan@techcorp.io,Kubernetes,cluster-admin,2025-09-07
+kyle_morgan@techcorp.io,Linear,Admin,2024-02-23
+kyle_morgan@techcorp.io,Zendesk,Read-only,2024-05-05
+lawrencesanchez@company.com,Zendesk,Light Agent,2024-06-19
+lawrencesanchez@company.com,Figma,Editor,2025-11-16
+lawrencesanchez@company.com,Okta,Help Desk Admin,2025-08-12
+lawrencesanchez@company.com,Tableau,Site Admin,2025-08-19
+lawrencesanchez@company.com,HubSpot,User,2024-02-21
+noah.brown@techcorp.io,Zendesk,Agent,2023-10-26
+noah.brown@techcorp.io,Snowflake,ACCOUNTADMIN,2024-06-18
+noah.brown@techcorp.io,GitHub,Maintain,2024-08-27
+kevin_simmons@bigco.com,Datadog,Admin,2025-02-16
+kevin_simmons@bigco.com,Zendesk,Agent,2025-10-19
+jason.henderson@company.com,Zendesk,Agent,2024-12-22
+jason.henderson@company.com,Notion,Full Access,2023-10-14
+jason.henderson@company.com,Kubernetes,view,2024-01-12
+jason.henderson@company.com,Sentry,Owner,2025-12-09
+jason.henderson@company.com,Tableau,Site Admin,2023-06-02
+heather_smith@devteam.io,Salesforce,Manager,2023-10-09
+petercox@devteam.io,Jira,Admin,2024-03-23
+petercox@devteam.io,Confluence,Space Admin,2025-02-03
+alexis.burns@bigco.com,Zoom,Basic,2025-09-16
+timothy.richardson@globalfirm.com,Salesforce,Admin,2023-02-04
+timothy.richardson@globalfirm.com,Zoom,Basic,2024-07-16
+timothy.richardson@globalfirm.com,Sentry,Member,2023-02-05
+timothy.richardson@globalfirm.com,Snowflake,Read-only,2024-01-03
+billywebb@company.com,AWS,PowerUser,2024-05-08
+benjaminanderson@company.com,Zoom,Member,2024-12-26
+benjaminanderson@company.com,CircleCI,Contributor,2025-03-23
+ethan.mcdonald@softworks.com,HubSpot,View Only,2025-07-29
+joseph.ruiz@techcorp.io,PagerDuty,Admin,2025-04-10
+joseph.ruiz@techcorp.io,Zoom,Member,2025-02-11
+joseph.ruiz@techcorp.io,Figma,Viewer,2025-09-01
+joseph.ruiz@techcorp.io,Jira,Admin,2023-01-20
+joseph.ruiz@techcorp.io,GitHub,Write,2023-06-19
+sarahgordon@techcorp.io,Snowflake,ACCOUNTADMIN,2024-04-15
+sarahgordon@techcorp.io,Zendesk,Agent,2026-03-06
+sarahgordon@techcorp.io,AWS,BillingOnly,2024-07-09
+sarahgordon@techcorp.io,CircleCI,Admin,2023-06-02
+jacobcoleman@techcorp.io,Sentry,Manager,2024-10-06
+jacobcoleman@techcorp.io,Linear,Admin,2024-02-29
+jacobcoleman@techcorp.io,GitHub,Write,2025-03-26
+amy.jimenez@datainc.org,Figma,Admin,2026-02-28
+willielee@devteam.io,Linear,Viewer,2026-01-12
+willielee@devteam.io,Okta,Read-only,2025-02-25
+janice_vasquez@softworks.com,Jira,Read-only,2023-04-20
+janice_vasquez@softworks.com,CircleCI,Admin,2025-06-14
+eric.evans@enterprise.net,Jira,Project Lead,2024-10-30
+eric.evans@enterprise.net,Zendesk,Admin,2024-07-13
+shirleyfisher@acme.org,Kubernetes,view,2024-01-16
+shirleyfisher@acme.org,PagerDuty,Manager,2023-06-25
+shirleyfisher@acme.org,HubSpot,User,2024-05-19
+shirleyfisher@acme.org,Okta,Super Admin,2023-06-18
+denise_wood@bigco.com,Confluence,Space Admin,2024-10-10
+denise_wood@bigco.com,Okta,Read-only,2023-08-07
+denise_wood@bigco.com,Zoom,Admin,2023-01-11
+bradley_jackson@company.com,Tableau,Site Admin,2023-09-29
+bradley_jackson@company.com,HubSpot,Super Admin,2024-01-19
+bradley_jackson@company.com,Notion,Can View,2025-07-08
+judy.vasquez@techcorp.io,Sentry,Owner,2024-12-25
+judy.vasquez@techcorp.io,CircleCI,Viewer,2023-07-10
+judy.vasquez@techcorp.io,Snowflake,USERADMIN,2025-02-27
+judy.vasquez@techcorp.io,AWS,Admin,2024-08-20
+judy.vasquez@techcorp.io,Salesforce,Manager,2025-03-05
+gloria_edwards@softworks.com,Sentry,Manager,2026-03-17
+dorothy.sanders@techcorp.io,Slack,Guest,2024-07-03
+dorothy.sanders@techcorp.io,Okta,Help Desk Admin,2023-10-26
+dorothy.sanders@techcorp.io,Zoom,Admin,2023-12-09
+dorothy.sanders@techcorp.io,Confluence,Space Admin,2024-07-19
+dorothy.sanders@techcorp.io,Notion,Can View,2024-09-05
+jack_ward@acme.org,Jira,Project Lead,2024-02-05
+jack_ward@acme.org,HubSpot,View Only,2023-08-08
+jack_ward@acme.org,Notion,Full Access,2024-09-15
+jack_ward@acme.org,PagerDuty,Admin,2025-03-21
+jeanweaver@startupxyz.com,Zoom,Member,2024-11-16
+jeanweaver@startupxyz.com,Okta,Help Desk Admin,2023-10-06
+jeanweaver@startupxyz.com,Zendesk,Light Agent,2024-10-18
+beverlymendoza@company.com,Datadog,Standard,2024-08-19
+beverlymendoza@company.com,Kubernetes,view,2026-03-25
+beverlymendoza@company.com,Zendesk,Agent,2024-10-29
+beverlymendoza@company.com,Slack,Multi-channel Guest,2024-07-28
+beverlymendoza@company.com,Okta,Help Desk Admin,2025-01-17
+kathryn.wood@techcorp.io,Linear,Admin,2026-01-22
+shirleyrobinson@techcorp.io,Sentry,Billing,2024-03-05
+shirleyrobinson@techcorp.io,Salesforce,Manager,2024-08-19
+kathryn_flores@startupxyz.com,Snowflake,Read-only,2023-10-13
+dylan.parker@enterprise.net,PagerDuty,Manager,2025-02-11
+dylan.parker@enterprise.net,Notion,Admin,2025-07-08
+dylan.parker@enterprise.net,Confluence,Space Admin,2025-03-31
+danielleholmes@startupxyz.com,CircleCI,Viewer,2026-01-04
+danielleholmes@startupxyz.com,Snowflake,ACCOUNTADMIN,2023-08-12
+danielleholmes@startupxyz.com,Sentry,Manager,2024-12-28
+danielleholmes@startupxyz.com,GitHub,Write,2023-04-01
+danielleholmes@startupxyz.com,HubSpot,View Only,2024-11-10
+martha.peterson@company.com,AWS,PowerUser,2025-11-11
+martha.peterson@company.com,Salesforce,Read-only,2025-07-01
+martha.peterson@company.com,Zoom,Member,2025-03-12
+martha.peterson@company.com,Notion,Can View,2025-10-21
+logan.hamilton@startupxyz.com,HubSpot,View Only,2023-08-03
+logan.hamilton@startupxyz.com,Salesforce,Standard User,2025-05-01
+jamesprice@acme.org,AWS,PowerUser,2024-12-14
+shirleyadams@bigco.com,Zendesk,Read-only,2024-12-14
+shirleyadams@bigco.com,Tableau,Viewer,2023-07-19
+shirleyadams@bigco.com,Datadog,Standard,2025-07-15
+russell.graham@softworks.com,Jira,Admin,2023-02-16
+russell.graham@softworks.com,Figma,Editor,2023-08-12
+russell.graham@softworks.com,GitHub,Write,2024-05-14
+markmartin@acme.org,Slack,Multi-channel Guest,2024-04-19
+markmartin@acme.org,Sentry,Billing,2024-01-13
+markmartin@acme.org,Zoom,Admin,2025-06-04
+markmartin@acme.org,Zendesk,Read-only,2023-03-01
+markmartin@acme.org,Snowflake,SYSADMIN,2025-07-09
+barbararussell@datainc.org,Snowflake,USERADMIN,2023-05-09
+barbararussell@datainc.org,Okta,Super Admin,2026-01-04
+barbararussell@datainc.org,Salesforce,Read-only,2025-01-19
+barbararussell@datainc.org,Datadog,Standard,2024-02-08
+barbararussell@datainc.org,CircleCI,Contributor,2023-08-22
+emily.kim@acme.org,Kubernetes,view,2025-03-14
+emily.kim@acme.org,CircleCI,Viewer,2023-08-22
+emily.kim@acme.org,Zendesk,Light Agent,2024-12-21
+brandon_sullivan@company.com,Zoom,Basic,2023-10-02
+brandon_sullivan@company.com,Slack,Guest,2023-08-30
+brandon_sullivan@company.com,Figma,Admin,2024-09-17
+brandon_sullivan@company.com,Jira,Admin,2024-01-10
+rebeccaferguson@globalfirm.com,Confluence,Space Admin,2023-10-10
+rebeccaferguson@globalfirm.com,CircleCI,Viewer,2025-02-24
+rebeccaferguson@globalfirm.com,Okta,Help Desk Admin,2024-01-16
+anthony_ross@softworks.com,Sentry,Billing,2024-08-14
+anthony_ross@softworks.com,Slack,Full Member,2024-01-19
+anthony_ross@softworks.com,Zoom,Member,2025-07-12
+anthony_ross@softworks.com,Linear,Viewer,2023-04-20
+willie.flores@globalfirm.com,Salesforce,Read-only,2025-02-25
+willie.flores@globalfirm.com,Kubernetes,view,2025-04-17
+willie.flores@globalfirm.com,Confluence,Space Admin,2025-05-01
+amanda.patterson@company.com,Kubernetes,admin,2024-08-21
+amanda.patterson@company.com,Slack,Admin,2024-07-16
+amanda.patterson@company.com,Jira,Write,2026-01-06
+amanda.patterson@company.com,Salesforce,Standard User,2023-12-11
+philipprice@devteam.io,Linear,Admin,2026-03-18
+philipprice@devteam.io,Kubernetes,cluster-admin,2024-07-02
+philipprice@devteam.io,Sentry,Member,2026-01-15
+philipprice@devteam.io,CircleCI,Admin,2025-06-22
+philip.morgan@startupxyz.com,Datadog,Admin,2025-07-10
+philip.morgan@startupxyz.com,Snowflake,USERADMIN,2024-12-14
+philip.morgan@startupxyz.com,AWS,Admin,2025-06-18
+philip.morgan@startupxyz.com,PagerDuty,Admin,2024-04-30
+philip.morgan@startupxyz.com,Figma,Admin,2024-12-19
+brittany.ramirez@devteam.io,Snowflake,ACCOUNTADMIN,2026-03-13
+brittany.ramirez@devteam.io,Slack,Guest,2025-12-26
+brittany.ramirez@devteam.io,Confluence,Read-only,2026-01-08
+brittany.ramirez@devteam.io,Datadog,Admin,2024-10-24
+brittany.ramirez@devteam.io,CircleCI,Viewer,2024-08-22
+walter_stewart@globalfirm.com,Linear,Viewer,2023-07-15
+walter_stewart@globalfirm.com,Notion,Full Access,2025-04-22
+walter_stewart@globalfirm.com,CircleCI,Admin,2024-07-21
+rachel.brooks@globalfirm.com,Confluence,Write,2024-10-21
+rachel.brooks@globalfirm.com,PagerDuty,Responder,2025-03-15
+michael_fox@globalfirm.com,Confluence,Space Admin,2025-07-14
+michael_fox@globalfirm.com,Linear,Admin,2023-07-10
+michael_fox@globalfirm.com,Notion,Can View,2025-11-21
+michael_fox@globalfirm.com,Snowflake,USERADMIN,2025-01-25
+raymond_howard@techcorp.io,Kubernetes,view,2025-01-03
+raymond_howard@techcorp.io,Zendesk,Admin,2025-12-30
+raymond_howard@techcorp.io,Salesforce,Manager,2024-03-22
+raymond_howard@techcorp.io,Jira,Project Lead,2024-03-09
+rachel_meyer@softworks.com,Notion,Full Access,2026-03-05
+rachel_meyer@softworks.com,Zendesk,Read-only,2024-12-04
+rachel_meyer@softworks.com,Figma,Viewer,2023-04-10
+rachel_meyer@softworks.com,Linear,Admin,2023-07-23
+marilyn.olson@enterprise.net,Salesforce,Manager,2023-01-02
+marilyn.olson@enterprise.net,AWS,BillingOnly,2024-02-19
+marilyn.olson@enterprise.net,Slack,Full Member,2024-09-10
+marilyn.olson@enterprise.net,Tableau,Creator,2024-07-15
+sandrareed@acme.org,HubSpot,User,2023-06-18
+shirleymartinez@techcorp.io,Slack,Guest,2024-04-24
+shirleymartinez@techcorp.io,GitHub,Maintain,2023-07-06
+shirleymartinez@techcorp.io,Okta,Super Admin,2023-01-03
+lauren_foster@enterprise.net,Kubernetes,admin,2024-04-08
+lauren_foster@enterprise.net,Jira,Project Lead,2023-01-20
+julia_ruiz@techcorp.io,Zendesk,Admin,2025-05-14
+sara.carter@startupxyz.com,Kubernetes,admin,2025-02-23
+sara.carter@startupxyz.com,Jira,Admin,2023-07-29
+nataliegonzales@company.com,Zendesk,Light Agent,2024-09-04
+gloria_nichols@globalfirm.com,Okta,Admin,2023-05-21
+gloria_nichols@globalfirm.com,Confluence,Admin,2023-12-03
+henrymoore@enterprise.net,HubSpot,View Only,2024-03-20
+henrymoore@enterprise.net,Datadog,Admin,2023-07-25
+henrymoore@enterprise.net,Confluence,Write,2023-09-10
+henrymoore@enterprise.net,Snowflake,Read-only,2024-12-20
+benjaminrose@techcorp.io,Zendesk,Admin,2024-05-23
+benjaminrose@techcorp.io,Confluence,Read-only,2023-02-24
+benjaminrose@techcorp.io,PagerDuty,Observer,2024-02-25
+benjaminrose@techcorp.io,Notion,Full Access,2025-03-13
+scottharrison@startupxyz.com,GitHub,Maintain,2023-08-19
+scottharrison@startupxyz.com,PagerDuty,Responder,2025-10-20
+scottharrison@startupxyz.com,Kubernetes,cluster-admin,2025-12-17
+josecruz@devteam.io,HubSpot,User,2023-09-28
+emma.freeman@acme.org,Linear,Member,2023-05-30
+emma.freeman@acme.org,Snowflake,ACCOUNTADMIN,2023-05-19
+emma.freeman@acme.org,HubSpot,Super Admin,2024-06-20
+emma.freeman@acme.org,Slack,Full Member,2023-03-23
+kellyrice@devteam.io,Okta,Read-only,2025-10-23
+charlottehall@datainc.org,Snowflake,USERADMIN,2023-06-21
+charlottehall@datainc.org,Okta,Read-only,2023-06-11
+charlottehall@datainc.org,Jira,Write,2023-11-15
+charlottehall@datainc.org,Confluence,Read-only,2025-03-11
+nicole.coleman@softworks.com,Jira,Write,2023-06-26
+nicole.coleman@softworks.com,Figma,Editor,2023-08-26
+nicole.coleman@softworks.com,Snowflake,Read-only,2023-04-23
+nicole.coleman@softworks.com,PagerDuty,Observer,2023-12-26
+nicole.coleman@softworks.com,GitHub,Admin,2023-01-26
+nicole_cox@globalfirm.com,Salesforce,Manager,2024-12-11
+nicole_cox@globalfirm.com,Slack,Guest,2023-12-08
+billy_romero@enterprise.net,Confluence,Admin,2024-11-17
+billy_romero@enterprise.net,Notion,Can View,2024-07-11
+billy_romero@enterprise.net,AWS,Admin,2024-06-22
+joanramos@globalfirm.com,Jira,Admin,2025-10-20
+joanramos@globalfirm.com,Kubernetes,admin,2025-01-23
+joanramos@globalfirm.com,Tableau,Creator,2024-06-06
+joanramos@globalfirm.com,CircleCI,Admin,2026-03-21
+joanramos@globalfirm.com,HubSpot,Super Admin,2024-04-12
+megan_baker@techcorp.io,Salesforce,Manager,2025-01-15
+megan_baker@techcorp.io,GitHub,Maintain,2023-11-04
+megan_baker@techcorp.io,Zoom,Admin,2023-03-14
+megan_baker@techcorp.io,PagerDuty,Manager,2024-04-04
+megan_baker@techcorp.io,Linear,Member,2024-05-23
+hannah_rose@datainc.org,Zendesk,Admin,2025-10-25
+hannah_rose@datainc.org,Notion,Admin,2024-01-03
+hannah_rose@datainc.org,Jira,Write,2025-11-22
+hannah_rose@datainc.org,HubSpot,Super Admin,2025-04-01
+nancy.murphy@startupxyz.com,Tableau,Explorer,2024-09-28
+ronald.nguyen@company.com,Jira,Admin,2025-01-25
+ronald.nguyen@company.com,Sentry,Manager,2024-08-20
+ronald.nguyen@company.com,Tableau,Explorer,2024-05-11
+gary.bryant@datainc.org,HubSpot,Admin,2023-11-05
+gary.bryant@datainc.org,Linear,Admin,2025-04-19
+gary.bryant@datainc.org,Kubernetes,cluster-admin,2024-04-22
+gary.bryant@datainc.org,Datadog,Read-only,2024-12-10
+peter.jordan@datainc.org,Zendesk,Admin,2025-02-09
+sophia_ryan@devteam.io,AWS,PowerUser,2025-05-09
+sophia_ryan@devteam.io,Datadog,Standard,2023-05-03
+sophia_ryan@devteam.io,CircleCI,Admin,2024-07-27
+aaronrogers@acme.org,GitHub,Write,2025-11-30
+eugene_johnson@techcorp.io,HubSpot,Admin,2025-03-18
+eugene_johnson@techcorp.io,Tableau,Site Admin,2026-03-08
+eugene_johnson@techcorp.io,Jira,Admin,2025-06-09
+eugene_johnson@techcorp.io,AWS,PowerUser,2024-04-29
+jeffrey_rivera@softworks.com,Notion,Can Edit,2024-10-13
+jeffrey_rivera@softworks.com,Zendesk,Read-only,2024-07-10
+jeffrey_rivera@softworks.com,Okta,Admin,2023-06-02
+richard.burns@globalfirm.com,Confluence,Admin,2023-11-15
+richard.burns@globalfirm.com,Linear,Admin,2023-12-03
+peterwright@bigco.com,Tableau,Explorer,2024-03-01
+peterwright@bigco.com,Zendesk,Read-only,2024-09-23
+peterwright@bigco.com,Snowflake,Read-only,2024-06-26
+peterwright@bigco.com,AWS,Admin,2023-07-05
+ann_henry@datainc.org,Figma,Admin,2024-11-02
+ann_henry@datainc.org,GitHub,Write,2023-07-06
+loriramos@datainc.org,HubSpot,Super Admin,2024-09-04
+loriramos@datainc.org,Okta,Read-only,2023-12-23
+frances_graham@softworks.com,Okta,Help Desk Admin,2026-02-12
+joshua_bryant@bigco.com,PagerDuty,Admin,2023-01-25
+joshua_bryant@bigco.com,AWS,Admin,2024-03-31
+joshua_bryant@bigco.com,Tableau,Creator,2024-02-10
+joshua_bryant@bigco.com,Linear,Member,2025-02-01
+joshua_bryant@bigco.com,Confluence,Admin,2024-06-14
+bradleymorgan@startupxyz.com,Salesforce,Admin,2024-02-09
+jeremy_robertson@globalfirm.com,Confluence,Admin,2025-08-02
+jeremy_robertson@globalfirm.com,Jira,Admin,2023-12-11
+jeremy_robertson@globalfirm.com,Zendesk,Read-only,2025-03-19
+jeremy_robertson@globalfirm.com,AWS,BillingOnly,2023-03-02
+douglas.martin@startupxyz.com,Snowflake,SYSADMIN,2024-07-17
+douglas.martin@startupxyz.com,Slack,Guest,2025-07-02
+douglas.martin@startupxyz.com,HubSpot,Admin,2023-03-12
+douglas.martin@startupxyz.com,Datadog,Read-only,2024-05-18
+annaprice@enterprise.net,Kubernetes,view,2023-05-05
+annaprice@enterprise.net,Snowflake,ACCOUNTADMIN,2024-07-26
+annaprice@enterprise.net,Sentry,Billing,2023-10-09
+christopher.scott@acme.org,Datadog,Standard,2025-01-05
+christopher.scott@acme.org,CircleCI,Contributor,2026-01-20
+christopher.scott@acme.org,PagerDuty,Manager,2024-12-05
+christopher.scott@acme.org,Salesforce,Standard User,2025-03-06
+jerrymedina@acme.org,Slack,Full Member,2023-03-02
+jerrymedina@acme.org,Salesforce,Standard User,2023-04-30
+jerrymedina@acme.org,Zendesk,Read-only,2025-12-20
+jason_taylor@devteam.io,Linear,Admin,2024-05-22
+jason_taylor@devteam.io,PagerDuty,Responder,2024-06-29
+jason_taylor@devteam.io,Slack,Admin,2024-03-25
+raymond_webb@bigco.com,Okta,Read-only,2025-01-04
+raymond_webb@bigco.com,HubSpot,Super Admin,2024-12-21
+raymond_webb@bigco.com,Slack,Full Member,2026-02-27
+raymond_webb@bigco.com,Sentry,Manager,2025-10-05
+raymond_webb@bigco.com,PagerDuty,Observer,2023-12-26
+jessica_evans@devteam.io,GitHub,Write,2023-02-10
+jessica_evans@devteam.io,Jira,Project Lead,2023-01-02
+jessica_evans@devteam.io,Zoom,Member,2024-02-17
+jessica_evans@devteam.io,PagerDuty,Responder,2024-11-28
+janiceryan@company.com,Zendesk,Admin,2023-10-30
+janiceryan@company.com,GitHub,Write,2023-08-16
+heather_ellis@company.com,HubSpot,User,2024-09-10
+heather_ellis@company.com,Jira,Read-only,2023-10-07
+heather_ellis@company.com,Zoom,Admin,2025-06-13
+heather_ellis@company.com,Okta,Help Desk Admin,2024-10-11
+heather_ellis@company.com,AWS,PowerUser,2026-02-24
+scottbutler@devteam.io,HubSpot,User,2023-09-18
+scottbutler@devteam.io,PagerDuty,Responder,2023-01-04
+scottbutler@devteam.io,Slack,Multi-channel Guest,2026-03-08
+scottbutler@devteam.io,Okta,Super Admin,2024-01-08
+scottbutler@devteam.io,Figma,Viewer,2024-10-13
+charlotte.washington@datainc.org,PagerDuty,Observer,2023-06-09
+charlotte.washington@datainc.org,Linear,Admin,2024-12-11
+charlotte.washington@datainc.org,AWS,ReadOnly,2023-12-10
+charlotte.washington@datainc.org,Kubernetes,cluster-admin,2024-11-18
+charlotte.washington@datainc.org,Confluence,Space Admin,2023-01-24
+jeremy_stewart@startupxyz.com,Datadog,Standard,2024-06-09
+jeremy_stewart@startupxyz.com,PagerDuty,Admin,2023-01-03
+jeremy_stewart@startupxyz.com,Jira,Admin,2025-03-01
+jeremy_davis@devteam.io,Snowflake,Read-only,2024-12-20
+jeremy_davis@devteam.io,Slack,Multi-channel Guest,2023-07-27
+jeremy_davis@devteam.io,Zoom,Member,2026-03-29
+jeremy_davis@devteam.io,Kubernetes,admin,2023-11-30
+theresapatel@devteam.io,Jira,Read-only,2024-06-18
+theresapatel@devteam.io,GitHub,Admin,2023-06-01
+theresapatel@devteam.io,Figma,Editor,2023-12-15
+theresapatel@devteam.io,Salesforce,Manager,2023-11-26
+kevinchavez@acme.org,Sentry,Owner,2024-11-23
+arthurmiller@devteam.io,Zoom,Basic,2025-06-08
+arthurmiller@devteam.io,Kubernetes,admin,2023-04-20
+arthurmiller@devteam.io,Salesforce,Admin,2024-11-09
+arthurmiller@devteam.io,Snowflake,SYSADMIN,2024-01-25
+arthurmiller@devteam.io,Slack,Multi-channel Guest,2026-02-08
+joe.rose@company.com,Notion,Admin,2025-03-15
+joe.rose@company.com,Figma,Viewer,2026-01-30
+joe.rose@company.com,Linear,Member,2023-11-11
+joe.rose@company.com,PagerDuty,Admin,2025-01-08
+joe.rose@company.com,AWS,Admin,2025-05-25
+alan_graham@acme.org,Figma,Viewer,2025-09-10
+george_gonzalez@startupxyz.com,AWS,PowerUser,2023-12-16
+george_gonzalez@startupxyz.com,Salesforce,Standard User,2023-06-17
+katherine_edwards@bigco.com,AWS,BillingOnly,2024-06-26
+katherine_edwards@bigco.com,Figma,Admin,2026-01-19
+katherine_edwards@bigco.com,Okta,Help Desk Admin,2024-01-14
+katherine_edwards@bigco.com,Kubernetes,edit,2025-02-20
+gregory_gutierrez@startupxyz.com,Slack,Guest,2025-06-19
+gregory_gutierrez@startupxyz.com,Tableau,Viewer,2024-06-23
+gregory_gutierrez@startupxyz.com,GitHub,Write,2024-07-04
+nicholas.lee@bigco.com,GitHub,Maintain,2024-04-10
+nicholas.lee@bigco.com,Confluence,Admin,2025-03-03
+nicholas.lee@bigco.com,AWS,BillingOnly,2026-01-01
+nicholas.lee@bigco.com,Jira,Project Lead,2026-03-18
+nicholas.lee@bigco.com,HubSpot,Admin,2025-09-02
+charlotte_webb@company.com,Jira,Write,2023-09-04
+charlotte_webb@company.com,Okta,Help Desk Admin,2023-12-21
+charlotte_webb@company.com,GitHub,Write,2024-03-09
+lauramills@techcorp.io,Confluence,Space Admin,2023-06-10
+lauramills@techcorp.io,GitHub,Maintain,2024-02-18
+david.davis@globalfirm.com,Zoom,Member,2023-05-18
+david.davis@globalfirm.com,Notion,Admin,2025-03-05
+jennifer.palmer@acme.org,Okta,Super Admin,2025-12-06
+jennifer.palmer@acme.org,Sentry,Billing,2023-08-19
+jennifer.palmer@acme.org,Zendesk,Read-only,2023-11-03
+jennifer.palmer@acme.org,Notion,Full Access,2026-03-06
+jennifer.palmer@acme.org,Tableau,Site Admin,2023-08-05
+stevenbryant@techcorp.io,AWS,ReadOnly,2025-02-23
+stevenbryant@techcorp.io,Figma,Viewer,2025-09-21
+stevenbryant@techcorp.io,Sentry,Billing,2023-03-18
+stevenbryant@techcorp.io,HubSpot,Admin,2024-07-18
+stevenbryant@techcorp.io,Snowflake,Read-only,2023-10-22
+sharon_chavez@startupxyz.com,Zoom,Basic,2024-05-01
+sharon_chavez@startupxyz.com,Okta,Super Admin,2025-08-31
+sharon_chavez@startupxyz.com,GitHub,Read-only,2025-02-01
+sharon_chavez@startupxyz.com,Linear,Admin,2024-11-22
+sharon_chavez@startupxyz.com,Zendesk,Light Agent,2024-09-28
+kevinromero@datainc.org,Kubernetes,admin,2024-09-07
+kevinromero@datainc.org,AWS,BillingOnly,2024-10-19
+kevinromero@datainc.org,PagerDuty,Observer,2025-05-03
+sophia_robinson@acme.org,Jira,Project Lead,2025-11-23
+sophia_robinson@acme.org,Datadog,Standard,2023-04-26
+sophia_robinson@acme.org,Tableau,Creator,2023-05-15
+sophia_robinson@acme.org,Linear,Member,2025-11-03
+sophia_robinson@acme.org,Snowflake,Read-only,2023-10-05
+margaret_jimenez@company.com,Linear,Admin,2024-05-25
+margaret_jimenez@company.com,Salesforce,Admin,2025-07-23
+margaret_jimenez@company.com,Slack,Admin,2025-01-08
+margaret_jimenez@company.com,Datadog,Read-only,2024-02-12
+margaret_jimenez@company.com,CircleCI,Contributor,2025-01-24
+sara_patel@devteam.io,CircleCI,Admin,2025-02-01
+sara_patel@devteam.io,Okta,Help Desk Admin,2025-07-02
+sara_patel@devteam.io,AWS,PowerUser,2025-08-29
+sara_patel@devteam.io,Salesforce,Standard User,2024-12-06
+sophiaturner@techcorp.io,Notion,Can Edit,2023-02-26
+sophiaturner@techcorp.io,Jira,Project Lead,2023-04-12
+eugene.robertson@globalfirm.com,Linear,Admin,2024-04-06
+eugene.robertson@globalfirm.com,Datadog,Read-only,2024-02-28
+vincent.watson@datainc.org,Snowflake,ACCOUNTADMIN,2025-08-28
+vincent.watson@datainc.org,CircleCI,Admin,2023-12-21
+vincent.watson@datainc.org,Salesforce,Admin,2024-04-03
+joehernandez@enterprise.net,Zoom,Member,2025-02-10
+joehernandez@enterprise.net,Figma,Editor,2025-07-29
+joehernandez@enterprise.net,Notion,Can Edit,2024-03-22
+christina.rose@enterprise.net,Figma,Admin,2025-11-13
+christina.rose@enterprise.net,CircleCI,Viewer,2025-02-05
+christina.rose@enterprise.net,Okta,Read-only,2024-09-03
+christina.rose@enterprise.net,AWS,Admin,2025-09-13
+frances.boyd@enterprise.net,Zendesk,Light Agent,2024-10-27
+kelly_ford@techcorp.io,Notion,Full Access,2025-11-25
+kelly_ford@techcorp.io,Figma,Admin,2023-04-27
+kelly_ford@techcorp.io,Datadog,Read-only,2025-04-07
+patrickholmes@bigco.com,Confluence,Read-only,2024-06-15
+patrickholmes@bigco.com,Salesforce,Manager,2025-04-08
+patrickholmes@bigco.com,Kubernetes,view,2023-03-14
+donnagonzales@acme.org,Linear,Viewer,2025-01-04
+donnagonzales@acme.org,Datadog,Read-only,2024-09-06
+donnagonzales@acme.org,Zendesk,Agent,2026-02-17
+donnagonzales@acme.org,PagerDuty,Responder,2024-08-24
+donnagonzales@acme.org,Kubernetes,cluster-admin,2025-08-22
+jacquelinemills@startupxyz.com,Notion,Full Access,2024-11-18
+jacquelinemills@startupxyz.com,Sentry,Owner,2024-03-31
+gloria_stevens@bigco.com,PagerDuty,Observer,2025-01-31
+gloria_stevens@bigco.com,Figma,Editor,2024-08-25
+gloria_stevens@bigco.com,Snowflake,Read-only,2023-08-30
+alexis_shaw@startupxyz.com,GitHub,Write,2025-10-21
+alexis_shaw@startupxyz.com,Linear,Admin,2025-02-20
+alexis_shaw@startupxyz.com,Jira,Read-only,2025-04-26
+alexis_shaw@startupxyz.com,Kubernetes,cluster-admin,2023-11-05
+gary_thompson@startupxyz.com,Datadog,Standard,2026-03-12
+gary_thompson@startupxyz.com,Zendesk,Read-only,2023-10-21
+garyhayes@datainc.org,Slack,Guest,2023-12-29
+garyhayes@datainc.org,Jira,Read-only,2023-04-29
+garyhayes@datainc.org,Kubernetes,cluster-admin,2025-07-14
+theresa.gutierrez@enterprise.net,Datadog,Standard,2023-06-30
+theresa.gutierrez@enterprise.net,Slack,Full Member,2025-06-07
+theresa.gutierrez@enterprise.net,Linear,Viewer,2025-05-29
+harold_cruz@acme.org,Snowflake,ACCOUNTADMIN,2025-12-29
+harold_cruz@acme.org,Kubernetes,admin,2025-02-03
+harold_cruz@acme.org,Okta,Super Admin,2024-10-21
+harold_cruz@acme.org,Salesforce,Read-only,2023-02-06
+jason_ross@startupxyz.com,PagerDuty,Responder,2024-12-06
+brendagordon@startupxyz.com,Confluence,Read-only,2023-12-09
+brendagordon@startupxyz.com,AWS,Admin,2023-04-04
+brendagordon@startupxyz.com,Okta,Read-only,2024-08-18
+john.wells@globalfirm.com,CircleCI,Viewer,2023-10-02
+john.wells@globalfirm.com,Zoom,Member,2025-09-30
+john.wells@globalfirm.com,Zendesk,Light Agent,2024-01-21
+john.wells@globalfirm.com,Snowflake,SYSADMIN,2025-04-06
+kathleen_payne@devteam.io,PagerDuty,Responder,2023-09-26
+jessecook@bigco.com,Salesforce,Read-only,2023-09-10
+jessecook@bigco.com,Linear,Member,2023-03-18
+elijah.ford@bigco.com,Notion,Admin,2023-02-10
+elijah.ford@bigco.com,Sentry,Owner,2023-08-26
+elijah.ford@bigco.com,GitHub,Maintain,2025-06-28
+elijah.ford@bigco.com,Linear,Member,2023-09-11
+nancy_richardson@globalfirm.com,Notion,Can Edit,2025-05-11
+nancy_richardson@globalfirm.com,Kubernetes,cluster-admin,2025-12-01
+nancy_richardson@globalfirm.com,Confluence,Read-only,2023-10-08
+nancy_richardson@globalfirm.com,Datadog,Standard,2023-08-03
+nancy_richardson@globalfirm.com,Salesforce,Admin,2024-08-01
+dianarogers@startupxyz.com,AWS,BillingOnly,2024-02-11
+billyrussell@bigco.com,Datadog,Read-only,2025-04-19
+billyrussell@bigco.com,Notion,Can Edit,2023-11-25
+billyrussell@bigco.com,CircleCI,Admin,2026-01-27
+billyrussell@bigco.com,Zoom,Member,2024-03-01
+billyrussell@bigco.com,HubSpot,View Only,2024-11-08
+annfoster@devteam.io,Salesforce,Admin,2023-08-15
+annfoster@devteam.io,Zoom,Basic,2025-10-08
+lawrencehughes@enterprise.net,Jira,Admin,2023-07-27
+lawrencehughes@enterprise.net,CircleCI,Contributor,2024-04-18
+peter_gomez@startupxyz.com,Figma,Admin,2023-12-24
+peter_gomez@startupxyz.com,Notion,Admin,2024-08-18
+peter_gomez@startupxyz.com,Tableau,Explorer,2024-10-02
+peter_gomez@startupxyz.com,GitHub,Maintain,2023-08-26
+cynthia_walker@globalfirm.com,GitHub,Admin,2023-10-11
+donald.olson@acme.org,Zendesk,Read-only,2024-07-03
+donald.olson@acme.org,HubSpot,Super Admin,2025-02-02
+sharonstevens@startupxyz.com,Slack,Multi-channel Guest,2025-07-23
+sharonstevens@startupxyz.com,AWS,ReadOnly,2025-02-28
+sharonstevens@startupxyz.com,Okta,Help Desk Admin,2025-05-13
+jordan_woods@datainc.org,AWS,Admin,2023-11-23
+jordan_woods@datainc.org,Confluence,Admin,2025-05-02
+betty.roberts@startupxyz.com,Kubernetes,edit,2023-03-01
+betty.roberts@startupxyz.com,Linear,Viewer,2023-09-25
+betty.roberts@startupxyz.com,Tableau,Viewer,2025-09-26
+betty.roberts@startupxyz.com,Slack,Admin,2025-04-22
+betty.roberts@startupxyz.com,Okta,Help Desk Admin,2023-04-05
+patrick.rivera@startupxyz.com,Notion,Can Edit,2023-01-26
+natalie_castillo@acme.org,Linear,Member,2024-05-24
+natalie_castillo@acme.org,Zoom,Member,2024-12-09
+natalie_castillo@acme.org,PagerDuty,Manager,2023-11-01
+natalie_castillo@acme.org,Zendesk,Admin,2023-01-24
+natalie_castillo@acme.org,AWS,PowerUser,2025-11-01
+elizabeth_wilson@softworks.com,Kubernetes,edit,2024-05-08
+elizabeth_wilson@softworks.com,Slack,Guest,2024-07-23
+elizabeth_wilson@softworks.com,Jira,Admin,2025-11-04
+elizabeth_wilson@softworks.com,Zoom,Admin,2026-02-01
+vincent.allen@bigco.com,Okta,Help Desk Admin,2026-03-19
+vincent.allen@bigco.com,PagerDuty,Manager,2023-06-30
+vincent.allen@bigco.com,Jira,Project Lead,2025-07-04
+vincent.allen@bigco.com,Tableau,Explorer,2023-09-01
+patricia_simpson@startupxyz.com,Salesforce,Admin,2026-02-15
+patricia_simpson@startupxyz.com,AWS,Admin,2023-07-06
+patricia_simpson@startupxyz.com,Okta,Read-only,2025-11-07
+patricia_simpson@startupxyz.com,Snowflake,SYSADMIN,2025-07-23
+ethan.alexander@enterprise.net,HubSpot,View Only,2024-11-10
+ethan.alexander@enterprise.net,GitHub,Maintain,2025-01-14
+ethan.alexander@enterprise.net,PagerDuty,Manager,2023-08-22
+susan.peterson@bigco.com,PagerDuty,Admin,2024-11-30
+thomas.henderson@bigco.com,Figma,Editor,2023-08-06
+thomas.henderson@bigco.com,Sentry,Owner,2023-12-03
+thomas.henderson@bigco.com,CircleCI,Contributor,2023-10-15
+sara.black@company.com,AWS,Admin,2025-03-15
+sara.black@company.com,Notion,Full Access,2025-07-25
+sara.black@company.com,Datadog,Admin,2024-11-23
+sara.black@company.com,Sentry,Owner,2025-04-28
+kenneth.vasquez@startupxyz.com,Linear,Admin,2025-07-11
+amy_walker@softworks.com,Linear,Admin,2025-12-22
+amy_walker@softworks.com,CircleCI,Viewer,2023-04-10
+amy_walker@softworks.com,Confluence,Space Admin,2025-09-16
+amy_walker@softworks.com,Kubernetes,admin,2026-03-30
+julia.gordon@datainc.org,Confluence,Space Admin,2024-10-21
+julia.gordon@datainc.org,AWS,BillingOnly,2025-05-07
+jacqueline_gutierrez@bigco.com,PagerDuty,Manager,2023-10-01
+jacqueline_gutierrez@bigco.com,Notion,Full Access,2025-04-25
+jacqueline_gutierrez@bigco.com,Okta,Read-only,2026-01-26
+jacqueline_gutierrez@bigco.com,Zendesk,Light Agent,2026-02-07
+jacqueline_gutierrez@bigco.com,Figma,Viewer,2024-03-21
+scott_mason@devteam.io,Datadog,Read-only,2024-12-08
+scott_mason@devteam.io,Figma,Viewer,2023-09-29
+teresahunt@company.com,CircleCI,Viewer,2024-10-22
+teresahunt@company.com,Sentry,Owner,2024-12-22
+kaylasanchez@globalfirm.com,Kubernetes,cluster-admin,2025-12-06
+kaylasanchez@globalfirm.com,Linear,Admin,2023-02-21
+kaylasanchez@globalfirm.com,Snowflake,Read-only,2023-10-25
+kaylasanchez@globalfirm.com,Figma,Admin,2023-04-26
+kaylasanchez@globalfirm.com,Sentry,Manager,2024-06-30
+jason.bailey@techcorp.io,Figma,Admin,2023-05-08
+jason.bailey@techcorp.io,Notion,Can Edit,2024-02-22
+kathleen.hall@softworks.com,GitHub,Maintain,2024-05-01
+kathleen.hall@softworks.com,HubSpot,User,2023-04-07
+kathleen.hall@softworks.com,Tableau,Viewer,2025-03-04
+kathleen.hall@softworks.com,AWS,BillingOnly,2024-10-02
+kathleen.hall@softworks.com,PagerDuty,Admin,2023-01-27
+joshua_smith@devteam.io,Datadog,Read-only,2025-01-23
+joshua_smith@devteam.io,Tableau,Creator,2024-02-01
+joshua_smith@devteam.io,PagerDuty,Observer,2025-07-08
+eugene_gordon@bigco.com,Jira,Write,2025-11-18
+eugene_gordon@bigco.com,Slack,Admin,2025-02-11
+williamnguyen@startupxyz.com,Snowflake,USERADMIN,2026-02-13
+larry.fernandez@bigco.com,Confluence,Admin,2024-11-07
+larry.fernandez@bigco.com,Slack,Multi-channel Guest,2023-11-14
+larry.fernandez@bigco.com,Notion,Admin,2023-11-11
+daniellenguyen@startupxyz.com,Zoom,Member,2026-03-18
+daniellenguyen@startupxyz.com,GitHub,Read-only,2023-05-30
+daniellenguyen@startupxyz.com,Figma,Viewer,2024-10-12
+jordan_rose@globalfirm.com,PagerDuty,Manager,2026-01-17
+jordan_rose@globalfirm.com,Slack,Multi-channel Guest,2023-07-08
+jordan_rose@globalfirm.com,CircleCI,Contributor,2024-03-29
+jordan_rose@globalfirm.com,Jira,Write,2024-11-10
+jordan_rose@globalfirm.com,Linear,Member,2025-01-08
+sandrawashington@globalfirm.com,Datadog,Read-only,2023-01-19
+sandrawashington@globalfirm.com,CircleCI,Admin,2024-12-09
+sandrawashington@globalfirm.com,Kubernetes,view,2024-05-07
+kenneth.bell@acme.org,Zoom,Admin,2025-03-01
+kenneth.bell@acme.org,PagerDuty,Observer,2026-01-11
+kenneth.bell@acme.org,GitHub,Read-only,2023-02-20
+kenneth.bell@acme.org,Zendesk,Light Agent,2025-11-19
+kenneth.bell@acme.org,Okta,Help Desk Admin,2025-09-23
+jessicanelson@startupxyz.com,Figma,Viewer,2024-01-30
+charlotte_snyder@startupxyz.com,CircleCI,Admin,2026-01-06
+charlotte_snyder@startupxyz.com,Jira,Admin,2023-05-15
+charlotte_snyder@startupxyz.com,AWS,PowerUser,2024-03-12
+ashleychavez@startupxyz.com,AWS,Admin,2023-11-11
+ashleychavez@startupxyz.com,Datadog,Admin,2025-07-29
+ashleychavez@startupxyz.com,Sentry,Member,2023-03-19
+ashleychavez@startupxyz.com,Snowflake,ACCOUNTADMIN,2023-05-31
+joycegomez@softworks.com,Slack,Guest,2026-02-16
+haroldalexander@techcorp.io,Linear,Admin,2024-06-13
+davidkim@enterprise.net,Okta,Read-only,2023-02-04
+davidkim@enterprise.net,Tableau,Viewer,2023-08-31
+davidkim@enterprise.net,Zoom,Basic,2023-01-13
+davidkim@enterprise.net,Snowflake,ACCOUNTADMIN,2023-04-04
+nicholas.miller@techcorp.io,HubSpot,Super Admin,2024-08-16
+ralph.crawford@datainc.org,Zoom,Member,2025-02-20
+ralph.crawford@datainc.org,Jira,Project Lead,2023-03-05
+ralph.crawford@datainc.org,Figma,Editor,2023-11-17
+miaschmidt@startupxyz.com,PagerDuty,Observer,2025-02-03
+miaschmidt@startupxyz.com,Confluence,Admin,2026-02-07
+miaschmidt@startupxyz.com,Okta,Admin,2023-09-10
+miaschmidt@startupxyz.com,Figma,Admin,2023-01-11
+miaschmidt@startupxyz.com,Linear,Viewer,2025-03-18
+davidhall@bigco.com,Sentry,Manager,2025-04-25
+davidhall@bigco.com,Jira,Write,2023-11-26
+davidhall@bigco.com,Figma,Admin,2024-03-28
+davidhall@bigco.com,Datadog,Read-only,2024-06-01
+davidhall@bigco.com,HubSpot,Admin,2023-08-23
+juan.ramos@startupxyz.com,Linear,Viewer,2025-08-02
+juan.ramos@startupxyz.com,GitHub,Admin,2024-08-18
+janice.gonzales@bigco.com,Notion,Admin,2024-02-09
+walter_sanders@devteam.io,Kubernetes,cluster-admin,2024-08-06
+walter_sanders@devteam.io,Zendesk,Admin,2024-02-01
+walter_sanders@devteam.io,HubSpot,User,2025-09-22
+walter_sanders@devteam.io,Confluence,Space Admin,2024-11-03
+walter_sanders@devteam.io,PagerDuty,Observer,2023-11-09
+samuel.moreno@techcorp.io,Linear,Admin,2024-10-03
+samuel.moreno@techcorp.io,HubSpot,Admin,2024-03-29
+samuel.moreno@techcorp.io,Zendesk,Read-only,2024-07-20
+samuel.moreno@techcorp.io,Snowflake,USERADMIN,2023-10-03
+samuel.moreno@techcorp.io,Slack,Guest,2025-09-09
+raymond_patterson@bigco.com,Tableau,Site Admin,2023-12-26
+raymond_patterson@bigco.com,HubSpot,Super Admin,2024-07-28
+raymond_patterson@bigco.com,Figma,Admin,2026-01-08
+raymond_patterson@bigco.com,Kubernetes,admin,2024-06-23
+amber.henderson@softworks.com,Jira,Admin,2025-11-04
+peter_thompson@enterprise.net,Linear,Viewer,2025-04-09
+samuelrobinson@devteam.io,Datadog,Read-only,2023-11-01
+samuelrobinson@devteam.io,GitHub,Read-only,2025-03-14
+samuelrobinson@devteam.io,Sentry,Manager,2024-08-18
+samuelrobinson@devteam.io,Notion,Full Access,2025-08-09
+samuelrobinson@devteam.io,Kubernetes,cluster-admin,2025-03-23
+james_fox@softworks.com,CircleCI,Viewer,2023-12-06
+james_fox@softworks.com,Salesforce,Read-only,2025-07-02
+james_fox@softworks.com,PagerDuty,Responder,2024-01-02
+victoriawilson@globalfirm.com,Linear,Admin,2025-09-25
+victoriawilson@globalfirm.com,Confluence,Write,2023-05-09
+victoriawilson@globalfirm.com,Kubernetes,edit,2025-01-26
+victoriawilson@globalfirm.com,HubSpot,Admin,2023-03-29
+victoriawilson@globalfirm.com,GitHub,Write,2025-11-26
+patrickpalmer@bigco.com,Okta,Super Admin,2023-03-23
+patrickpalmer@bigco.com,Kubernetes,edit,2023-07-31
+patrickpalmer@bigco.com,Tableau,Explorer,2024-06-23
+joan_wilson@globalfirm.com,Sentry,Member,2023-06-09
+joan_wilson@globalfirm.com,Linear,Viewer,2024-05-30
+joan_wilson@globalfirm.com,Slack,Multi-channel Guest,2024-04-01
+joan_wilson@globalfirm.com,Okta,Help Desk Admin,2024-12-23
+joan_wilson@globalfirm.com,CircleCI,Contributor,2025-09-24
+lawrence_king@startupxyz.com,Zoom,Member,2023-12-06
+lawrence_king@startupxyz.com,Salesforce,Read-only,2023-06-07
+lawrence_king@startupxyz.com,CircleCI,Viewer,2024-07-29
+lawrence_king@startupxyz.com,Confluence,Write,2023-11-04
+vincent.murray@techcorp.io,Slack,Admin,2024-04-16
+vincent.murray@techcorp.io,HubSpot,View Only,2024-11-07
+abigailromero@globalfirm.com,Kubernetes,view,2025-09-08
+joshua.bennett@softworks.com,Linear,Viewer,2025-04-21
+joshua.bennett@softworks.com,Slack,Admin,2024-05-14
+kathryn.simmons@techcorp.io,Confluence,Write,2023-10-03
+sandrahayes@techcorp.io,GitHub,Read-only,2024-01-04
+sandrahayes@techcorp.io,Linear,Viewer,2025-04-10
+sandrahayes@techcorp.io,Confluence,Admin,2024-08-03
+sandrahayes@techcorp.io,Zoom,Admin,2024-03-19
+sandrahayes@techcorp.io,Slack,Multi-channel Guest,2025-08-23
+donnaowens@startupxyz.com,Slack,Full Member,2025-11-12
+donnaowens@startupxyz.com,PagerDuty,Observer,2023-12-10
+donnaowens@startupxyz.com,Snowflake,USERADMIN,2025-07-17
+donnaowens@startupxyz.com,Confluence,Admin,2024-04-15
+russell_gomez@devteam.io,Okta,Admin,2025-12-06
+russell_gomez@devteam.io,Confluence,Space Admin,2023-11-03
+russell_gomez@devteam.io,AWS,Admin,2023-12-30
+russell_gomez@devteam.io,Salesforce,Manager,2023-03-21
+walterrogers@bigco.com,CircleCI,Viewer,2026-01-09
+walterrogers@bigco.com,AWS,Admin,2025-06-02
+walterrogers@bigco.com,Jira,Project Lead,2025-01-28
+walterrogers@bigco.com,Kubernetes,cluster-admin,2025-12-21
+walterrogers@bigco.com,Confluence,Space Admin,2024-04-14
+emilyperry@globalfirm.com,Okta,Admin,2024-06-05
+emilyperry@globalfirm.com,HubSpot,View Only,2024-04-21
+emilyperry@globalfirm.com,AWS,Admin,2024-08-03
+emilyperry@globalfirm.com,Snowflake,Read-only,2024-06-11
+sean_wright@techcorp.io,Salesforce,Admin,2025-11-30
+sean_wright@techcorp.io,Zoom,Admin,2025-02-07
+adam_long@softworks.com,Zendesk,Light Agent,2023-08-07
+adam_long@softworks.com,Snowflake,SYSADMIN,2025-05-22
+jamesward@startupxyz.com,Notion,Can Edit,2025-03-24
+jamesward@startupxyz.com,Zoom,Admin,2025-04-26
+jamesward@startupxyz.com,Sentry,Billing,2024-01-02
+jamesward@startupxyz.com,Snowflake,USERADMIN,2026-02-19
+jamesward@startupxyz.com,HubSpot,View Only,2024-06-03
+billy.fox@bigco.com,Linear,Viewer,2023-10-10
+billy.fox@bigco.com,HubSpot,Super Admin,2024-04-15
+billy.fox@bigco.com,Okta,Help Desk Admin,2023-11-28
+zachary_olson@bigco.com,Datadog,Read-only,2025-03-31
+christine_freeman@softworks.com,Sentry,Billing,2023-01-11
+christine_freeman@softworks.com,GitHub,Admin,2023-10-25
+christine_freeman@softworks.com,Slack,Multi-channel Guest,2025-06-10
+peterreyes@globalfirm.com,Jira,Read-only,2024-03-30
+kathleen.simpson@devteam.io,Jira,Project Lead,2025-12-03
+kathleen.simpson@devteam.io,GitHub,Read-only,2023-04-28
+kathleen.simpson@devteam.io,Okta,Admin,2025-10-09
+victorialopez@enterprise.net,Salesforce,Read-only,2023-03-10
+victorialopez@enterprise.net,Datadog,Read-only,2025-11-11
+victorialopez@enterprise.net,CircleCI,Viewer,2024-04-19
+victorialopez@enterprise.net,Figma,Viewer,2023-12-14
+megan_weaver@devteam.io,HubSpot,Admin,2023-01-01
+amber_mills@acme.org,Jira,Project Lead,2024-12-24
+amber_mills@acme.org,Notion,Can View,2025-04-10
+barbaraallen@softworks.com,Datadog,Read-only,2024-08-05
+barbaraallen@softworks.com,CircleCI,Viewer,2026-02-19
+barbaraallen@softworks.com,Salesforce,Standard User,2024-12-12
+barbaraallen@softworks.com,Jira,Read-only,2024-04-08
+barbaraallen@softworks.com,Linear,Viewer,2024-02-03
+raymond.sanchez@bigco.com,Okta,Admin,2025-04-13
+raymond.sanchez@bigco.com,Linear,Viewer,2023-08-07
+raymond.sanchez@bigco.com,Salesforce,Admin,2025-10-27
+raymond.sanchez@bigco.com,Notion,Can Edit,2024-11-27
+austinwest@company.com,CircleCI,Contributor,2026-01-06
+andrew.simmons@acme.org,Notion,Can Edit,2025-07-28
+andrew.simmons@acme.org,Tableau,Viewer,2023-02-26
+andrew.simmons@acme.org,Okta,Help Desk Admin,2023-08-27
+andrew.simmons@acme.org,Kubernetes,edit,2023-05-19
+andrew.simmons@acme.org,PagerDuty,Manager,2024-03-27
+walterbailey@enterprise.net,Zendesk,Light Agent,2025-11-23
+walterbailey@enterprise.net,Snowflake,ACCOUNTADMIN,2024-06-23
+diana_fisher@techcorp.io,Figma,Editor,2024-12-01
+diana_fisher@techcorp.io,Jira,Admin,2026-02-09
+ralph_castillo@devteam.io,Kubernetes,edit,2024-03-23
+ralph_castillo@devteam.io,Zendesk,Light Agent,2024-01-10
+gabrielgardner@bigco.com,Kubernetes,admin,2024-05-10
+gabrielgardner@bigco.com,Datadog,Standard,2024-02-28
+barbara.hunt@techcorp.io,Datadog,Read-only,2024-12-30
+barbara.hunt@techcorp.io,PagerDuty,Responder,2023-08-07
+abigail.nichols@startupxyz.com,Jira,Project Lead,2023-01-14
+charlotte.white@devteam.io,GitHub,Read-only,2025-10-02
+charlotte.white@devteam.io,Kubernetes,admin,2025-11-12
+charlotte.white@devteam.io,HubSpot,User,2025-03-25
+charlotte.white@devteam.io,Zendesk,Agent,2026-03-27
+charlotte.white@devteam.io,Linear,Admin,2023-04-21
+carlos_holmes@techcorp.io,Snowflake,Read-only,2023-12-24
+carlos_holmes@techcorp.io,Kubernetes,view,2023-09-04
+carlos_holmes@techcorp.io,Sentry,Billing,2024-10-08
+carlos_holmes@techcorp.io,GitHub,Admin,2023-01-25
+carlos_holmes@techcorp.io,HubSpot,Admin,2025-02-16
+kevin.medina@startupxyz.com,AWS,ReadOnly,2024-04-30
+kevin.medina@startupxyz.com,Zendesk,Light Agent,2025-08-23
+kevin.medina@startupxyz.com,HubSpot,User,2025-01-19
+kevin.medina@startupxyz.com,Notion,Full Access,2025-10-18
+kevin.medina@startupxyz.com,Slack,Multi-channel Guest,2024-03-07
+elizabeth_cruz@company.com,HubSpot,View Only,2024-01-04
+elizabeth_cruz@company.com,Zoom,Basic,2023-09-26
+elizabeth_cruz@company.com,Okta,Admin,2023-07-24
+elizabeth_cruz@company.com,Notion,Can Edit,2024-04-27
+carolyn.ortiz@devteam.io,Snowflake,Read-only,2023-01-20
+carolyn.ortiz@devteam.io,Okta,Admin,2025-05-13
+carolyn.ortiz@devteam.io,Datadog,Standard,2023-10-03
+carolyn.ortiz@devteam.io,Confluence,Read-only,2025-09-23
+carolyn.ortiz@devteam.io,CircleCI,Contributor,2024-05-28
+garymendoza@devteam.io,Linear,Admin,2024-03-17
+garymendoza@devteam.io,GitHub,Read-only,2025-09-02
+garymendoza@devteam.io,Okta,Super Admin,2025-07-10
+garymendoza@devteam.io,AWS,ReadOnly,2024-06-16
+garymendoza@devteam.io,Slack,Guest,2025-01-07
+randy.campbell@acme.org,Sentry,Owner,2024-12-20
+randy.campbell@acme.org,Notion,Full Access,2026-03-27
+randy.campbell@acme.org,HubSpot,Admin,2024-08-05
+randy.campbell@acme.org,Salesforce,Standard User,2024-10-27
+randy.campbell@acme.org,Snowflake,Read-only,2025-07-04
+christopherhicks@devteam.io,Okta,Read-only,2025-08-07
+randycook@bigco.com,Slack,Multi-channel Guest,2026-03-16
+randycook@bigco.com,Zendesk,Read-only,2023-05-27
+andrewnguyen@bigco.com,Slack,Guest,2024-04-12
+angelacole@startupxyz.com,Zendesk,Read-only,2024-07-09
+angelacole@startupxyz.com,Figma,Editor,2025-01-13
+angelacole@startupxyz.com,Notion,Can View,2025-04-27
+johnchavez@startupxyz.com,Slack,Full Member,2024-04-25
+johnchavez@startupxyz.com,Salesforce,Standard User,2023-06-13
+jean_green@techcorp.io,Slack,Admin,2023-07-15
+jean_green@techcorp.io,Okta,Super Admin,2025-08-27
+frankmason@startupxyz.com,GitHub,Admin,2024-06-21
+frankmason@startupxyz.com,Salesforce,Read-only,2023-06-22
+frankmason@startupxyz.com,Okta,Help Desk Admin,2024-09-25
+frankmason@startupxyz.com,CircleCI,Admin,2024-05-21
+frankmason@startupxyz.com,Jira,Read-only,2025-06-26
+nathan_herrera@startupxyz.com,Confluence,Write,2023-02-28
+nathan_herrera@startupxyz.com,CircleCI,Admin,2024-12-31
+nicole_turner@devteam.io,Kubernetes,edit,2026-01-28
+nicole_turner@devteam.io,Tableau,Viewer,2023-10-04
+nicole_turner@devteam.io,Sentry,Manager,2025-07-24
+margaretmurphy@devteam.io,Snowflake,Read-only,2026-01-10
+margaretmurphy@devteam.io,CircleCI,Admin,2023-07-03
+margaretmurphy@devteam.io,Sentry,Billing,2024-09-22
+margaretmurphy@devteam.io,Figma,Editor,2025-04-24
+margaretmurphy@devteam.io,HubSpot,User,2023-11-15
+carolyncrawford@startupxyz.com,Salesforce,Read-only,2024-12-05
+carolyncrawford@startupxyz.com,Zoom,Member,2025-08-18
+carolyncrawford@startupxyz.com,CircleCI,Viewer,2023-01-18
+emma_garcia@devteam.io,Kubernetes,edit,2024-04-18
+emma_garcia@devteam.io,Figma,Admin,2026-01-27
+emma_garcia@devteam.io,Salesforce,Standard User,2024-01-22
+emma_garcia@devteam.io,Snowflake,Read-only,2026-02-22
+johnvasquez@company.com,Okta,Help Desk Admin,2024-03-27
+johnvasquez@company.com,PagerDuty,Observer,2023-06-12
+johnvasquez@company.com,Slack,Multi-channel Guest,2024-05-05
+johnvasquez@company.com,Zoom,Basic,2024-07-10
+johnny.owens@startupxyz.com,Sentry,Manager,2023-05-21
+johnny.owens@startupxyz.com,Notion,Full Access,2023-10-07
+johnny.owens@startupxyz.com,Snowflake,USERADMIN,2023-08-15
+juliaross@globalfirm.com,Zoom,Admin,2024-10-18
+juliaross@globalfirm.com,Tableau,Site Admin,2023-11-08
+juliaross@globalfirm.com,Notion,Admin,2025-12-31
+juliaross@globalfirm.com,Kubernetes,cluster-admin,2024-01-16
+timothyhunt@startupxyz.com,Figma,Editor,2023-09-14
+loripayne@acme.org,Salesforce,Admin,2025-10-07
+loripayne@acme.org,PagerDuty,Responder,2024-12-01
+loripayne@acme.org,Jira,Project Lead,2024-09-30
+loripayne@acme.org,Confluence,Space Admin,2025-01-30
+matthew_robertson@company.com,GitHub,Admin,2024-06-29
+matthew_robertson@company.com,Zendesk,Read-only,2023-05-27
+matthew_robertson@company.com,Jira,Project Lead,2024-01-07
+matthew_robertson@company.com,Confluence,Write,2024-05-27
+douglas_rodriguez@datainc.org,Salesforce,Manager,2024-05-21
+douglas_rodriguez@datainc.org,AWS,Admin,2024-02-12
+douglas_rodriguez@datainc.org,PagerDuty,Manager,2023-07-12
+douglas_rodriguez@datainc.org,Okta,Admin,2025-08-26
+alexis_king@techcorp.io,Figma,Viewer,2026-01-30
+alexis_king@techcorp.io,Zendesk,Admin,2024-06-02
+alexis_king@techcorp.io,Slack,Multi-channel Guest,2024-09-03
+alexis_king@techcorp.io,GitHub,Write,2025-01-08
+katherine.jordan@acme.org,Datadog,Admin,2024-04-28
+dorothywebb@enterprise.net,Zendesk,Admin,2025-03-21
+dorothywebb@enterprise.net,Salesforce,Read-only,2023-01-19
+dorothywebb@enterprise.net,Slack,Admin,2025-08-31
+dorothywebb@enterprise.net,Notion,Full Access,2025-01-30
+terry_gomez@acme.org,PagerDuty,Responder,2025-10-20
+cheryl.richardson@enterprise.net,Zoom,Member,2023-05-03
+judith.martin@acme.org,HubSpot,Admin,2026-01-03
+marilynschmidt@devteam.io,Confluence,Space Admin,2024-04-21
+janet.white@devteam.io,Sentry,Manager,2023-02-13
+janet.white@devteam.io,HubSpot,View Only,2025-01-03
+janet.white@devteam.io,Tableau,Creator,2024-05-28
+shirley_olson@techcorp.io,Kubernetes,view,2026-02-18
+jackschmidt@startupxyz.com,Sentry,Manager,2026-01-18
+jackschmidt@startupxyz.com,Kubernetes,edit,2024-10-24
+jackschmidt@startupxyz.com,Datadog,Read-only,2025-08-17
+heather.stone@enterprise.net,Zoom,Admin,2025-12-23
+heather.stone@enterprise.net,Sentry,Manager,2025-07-09
+heather.stone@enterprise.net,Slack,Guest,2024-06-23
+ralph.nguyen@bigco.com,HubSpot,Admin,2023-02-08
+ralph.nguyen@bigco.com,Tableau,Explorer,2024-05-04
+ralph.nguyen@bigco.com,Salesforce,Standard User,2023-05-10
+ralph.nguyen@bigco.com,CircleCI,Viewer,2026-01-08
+ralph.nguyen@bigco.com,Okta,Help Desk Admin,2024-01-24
+williehenry@enterprise.net,Kubernetes,view,2024-10-21
+williehenry@enterprise.net,Sentry,Owner,2023-07-17
+williehenry@enterprise.net,Confluence,Admin,2023-03-31
+williehenry@enterprise.net,Figma,Admin,2024-01-01
+williehenry@enterprise.net,Zendesk,Admin,2024-02-18
+jeffreyboyd@techcorp.io,Kubernetes,admin,2023-07-22
+kylefernandez@startupxyz.com,Linear,Viewer,2025-03-06
+jose.robinson@acme.org,CircleCI,Contributor,2024-03-28
+jose.robinson@acme.org,Linear,Viewer,2023-05-26
+jose.robinson@acme.org,Notion,Admin,2024-03-03
+jose.robinson@acme.org,GitHub,Maintain,2023-06-13
+barbara.watson@bigco.com,GitHub,Read-only,2023-04-30
+barbara.watson@bigco.com,HubSpot,User,2025-12-19
+barbara.watson@bigco.com,Sentry,Owner,2023-05-25
+barbara.watson@bigco.com,Snowflake,USERADMIN,2023-06-09
+matthew.murphy@softworks.com,CircleCI,Admin,2024-04-18
+matthew.murphy@softworks.com,AWS,BillingOnly,2024-01-24
+dianewest@enterprise.net,CircleCI,Viewer,2024-01-02
+dianewest@enterprise.net,PagerDuty,Manager,2023-08-05
+johnny_ryan@softworks.com,HubSpot,Admin,2026-01-31
+johnny_ryan@softworks.com,Tableau,Viewer,2025-10-30
+johnny_ryan@softworks.com,Snowflake,USERADMIN,2023-11-20
+johnny_ryan@softworks.com,AWS,BillingOnly,2024-12-22
+johnny_ryan@softworks.com,Slack,Guest,2026-01-31
+jordanflores@devteam.io,HubSpot,User,2024-05-07
+jordanflores@devteam.io,Snowflake,SYSADMIN,2025-02-07
+jordanflores@devteam.io,Linear,Viewer,2024-06-04
+betty_ford@datainc.org,Tableau,Site Admin,2023-03-12
+betty_ford@datainc.org,Zoom,Member,2023-02-03
+betty_ford@datainc.org,Okta,Admin,2024-09-10
+brenda.rodriguez@enterprise.net,Figma,Admin,2024-03-15
+joan_ramos@globalfirm.com,Salesforce,Read-only,2023-07-13
+joan_ramos@globalfirm.com,Notion,Admin,2025-07-31
+joan_ramos@globalfirm.com,Sentry,Member,2023-11-16
+bettynichols@enterprise.net,Notion,Full Access,2024-04-22
+bettynichols@enterprise.net,HubSpot,User,2024-09-07
+denise_morales@company.com,Linear,Member,2026-03-11
+stephen_carter@techcorp.io,Jira,Project Lead,2023-12-21
+stephen_carter@techcorp.io,Zendesk,Read-only,2026-03-26
+nancyrose@globalfirm.com,Zoom,Basic,2024-09-07
+marie.gordon@company.com,Linear,Member,2023-06-10
+christinerogers@acme.org,Zendesk,Light Agent,2025-06-08
+edward.moore@softworks.com,AWS,Admin,2024-09-16
+edward.moore@softworks.com,PagerDuty,Admin,2024-10-15
+edward.moore@softworks.com,Salesforce,Read-only,2024-10-31
+edward.moore@softworks.com,Okta,Admin,2023-11-10
+jordan_collins@globalfirm.com,Okta,Help Desk Admin,2026-03-24
+emily_gordon@company.com,Jira,Write,2023-09-28
+emily_gordon@company.com,PagerDuty,Observer,2023-06-19
+emily_gordon@company.com,Snowflake,Read-only,2026-03-16
+emily_gordon@company.com,Figma,Viewer,2023-04-11
+emily_gordon@company.com,Okta,Help Desk Admin,2024-06-21
+emily_king@softworks.com,Okta,Help Desk Admin,2023-09-25
+brian.lewis@company.com,Kubernetes,admin,2025-09-26
+brian.lewis@company.com,Sentry,Billing,2026-03-16
+patriciamorales@globalfirm.com,Sentry,Manager,2024-05-11
+patriciamorales@globalfirm.com,CircleCI,Admin,2024-06-29
+samuel_jones@acme.org,Zendesk,Read-only,2025-05-17
+samuel_jones@acme.org,Linear,Member,2024-12-14
+samuel_jones@acme.org,Jira,Write,2024-10-18
+samuel_jones@acme.org,AWS,ReadOnly,2023-02-19
+susanallen@devteam.io,Slack,Full Member,2025-06-21
+susanallen@devteam.io,HubSpot,Super Admin,2024-04-23
+susanallen@devteam.io,Tableau,Creator,2025-02-04
+sandra_taylor@bigco.com,Jira,Admin,2024-05-12
+sandra_taylor@bigco.com,AWS,PowerUser,2024-08-12
+patrick.kennedy@datainc.org,Zendesk,Admin,2024-09-16
+evelynmcdonald@globalfirm.com,Kubernetes,admin,2024-02-22
+evelynmcdonald@globalfirm.com,Salesforce,Standard User,2026-01-28
+evelynmcdonald@globalfirm.com,Zendesk,Read-only,2023-10-17
+evelynmcdonald@globalfirm.com,Datadog,Read-only,2023-02-07
+elizabeth_fox@softworks.com,Linear,Admin,2023-05-04
+elizabeth_fox@softworks.com,CircleCI,Contributor,2024-02-16
+elizabeth_fox@softworks.com,GitHub,Read-only,2023-04-19
+elizabeth_fox@softworks.com,Notion,Can View,2023-01-18
+olivia.meyer@company.com,Okta,Read-only,2025-01-07
+ethanhenderson@devteam.io,Salesforce,Standard User,2025-03-02
+margaret.ford@bigco.com,Okta,Super Admin,2024-10-08
+margaret.ford@bigco.com,CircleCI,Contributor,2025-12-24
+christopher.reyes@datainc.org,Slack,Full Member,2025-10-22
+thomasallen@startupxyz.com,Sentry,Member,2024-11-14
+thomasallen@startupxyz.com,Salesforce,Manager,2025-03-16
+thomasallen@startupxyz.com,GitHub,Write,2023-02-07
+thomasallen@startupxyz.com,PagerDuty,Observer,2024-12-21
+loganporter@softworks.com,Figma,Editor,2023-05-07
+loganporter@softworks.com,PagerDuty,Observer,2025-03-03
+loganporter@softworks.com,CircleCI,Admin,2026-02-10
+katherinegutierrez@datainc.org,PagerDuty,Manager,2023-10-09
+katherinegutierrez@datainc.org,Confluence,Admin,2025-02-21
+katherinegutierrez@datainc.org,Zendesk,Agent,2025-05-04
+emmawest@softworks.com,Linear,Member,2024-10-01
+emmawest@softworks.com,Confluence,Read-only,2025-07-08
+henrysanchez@techcorp.io,Confluence,Read-only,2025-12-08
+henrysanchez@techcorp.io,Datadog,Admin,2025-05-30
+henrysanchez@techcorp.io,Zoom,Admin,2026-03-02
+henrysanchez@techcorp.io,Linear,Admin,2024-10-12
+henrysanchez@techcorp.io,Sentry,Owner,2026-02-15
+juan_freeman@globalfirm.com,AWS,ReadOnly,2025-04-27
+juan_freeman@globalfirm.com,Slack,Multi-channel Guest,2024-09-13
+juan_freeman@globalfirm.com,Zendesk,Read-only,2024-07-14
+juan_freeman@globalfirm.com,Confluence,Write,2024-01-20
+juan_freeman@globalfirm.com,Salesforce,Admin,2023-09-27
+evelyn_morris@devteam.io,Salesforce,Read-only,2024-04-20
+evelyn_morris@devteam.io,Notion,Full Access,2023-02-23
+peterhenderson@devteam.io,Jira,Project Lead,2025-02-04
+peterhenderson@devteam.io,Kubernetes,admin,2025-03-04
+peterhenderson@devteam.io,Confluence,Space Admin,2025-08-28
+matthew_gray@devteam.io,Slack,Full Member,2023-03-08
+matthew_gray@devteam.io,Datadog,Standard,2023-01-31
+roy.cooper@enterprise.net,Snowflake,SYSADMIN,2023-05-16
+roy.cooper@enterprise.net,PagerDuty,Responder,2025-06-18
+roy.cooper@enterprise.net,Datadog,Read-only,2025-09-30
+danielle.bryant@techcorp.io,Tableau,Viewer,2023-03-27
+danielle.bryant@techcorp.io,PagerDuty,Manager,2024-10-02
+danielle.bryant@techcorp.io,Snowflake,Read-only,2026-03-17
+lisa.white@devteam.io,Sentry,Billing,2025-07-24
+lisa.white@devteam.io,CircleCI,Admin,2024-05-18
+lisa.white@devteam.io,GitHub,Maintain,2023-03-22
+lisa.white@devteam.io,Linear,Viewer,2025-03-04
+lisa.white@devteam.io,AWS,Admin,2024-01-24
+johnnyortiz@acme.org,Tableau,Explorer,2025-08-02
+johnnyortiz@acme.org,Okta,Admin,2025-05-15
+johnnyortiz@acme.org,Figma,Editor,2023-04-22
+jessicamason@softworks.com,Confluence,Write,2026-01-24
+jessicamason@softworks.com,Tableau,Creator,2025-03-16
+jessicamason@softworks.com,Linear,Member,2024-10-24
+jessicamason@softworks.com,Jira,Project Lead,2023-02-21
+jessicamason@softworks.com,AWS,PowerUser,2025-07-18
+raymond_moreno@techcorp.io,Datadog,Read-only,2023-12-02
+raymond_moreno@techcorp.io,Tableau,Site Admin,2023-07-06
+raymond_moreno@techcorp.io,Jira,Admin,2025-07-09
+raymond_moreno@techcorp.io,Notion,Can Edit,2023-06-24
+raymond_moreno@techcorp.io,Zendesk,Read-only,2025-11-13
+alexanderrice@devteam.io,Slack,Full Member,2024-11-17
+alexanderrice@devteam.io,Okta,Admin,2023-11-29
+alexanderrice@devteam.io,Sentry,Manager,2024-01-02
+alexanderrice@devteam.io,Linear,Viewer,2023-04-16
+alexanderrice@devteam.io,GitHub,Maintain,2024-09-22
+susan_cox@datainc.org,Tableau,Site Admin,2023-09-27
+susan_cox@datainc.org,Figma,Admin,2023-01-08
+susan_cox@datainc.org,Slack,Guest,2023-01-26
+alexanderclark@datainc.org,Kubernetes,view,2024-05-02
+alexanderclark@datainc.org,Zoom,Admin,2025-09-01
+alexanderclark@datainc.org,Sentry,Billing,2025-04-19
+alexanderclark@datainc.org,Salesforce,Manager,2023-06-12
+jason.flores@bigco.com,Zoom,Admin,2024-01-14
+jason.flores@bigco.com,Salesforce,Read-only,2023-04-23
+jason.flores@bigco.com,PagerDuty,Observer,2023-03-17
+jason.flores@bigco.com,Notion,Full Access,2023-03-08
+jason.flores@bigco.com,Datadog,Read-only,2026-03-29
+margaret_sanders@softworks.com,Figma,Editor,2024-01-01
+margaret_sanders@softworks.com,Zendesk,Agent,2024-08-05
+margaret_sanders@softworks.com,Jira,Write,2025-07-21
+margaret_sanders@softworks.com,GitHub,Read-only,2023-03-15
+margaret_sanders@softworks.com,AWS,Admin,2024-09-04
+sandra.howard@datainc.org,HubSpot,View Only,2026-02-01
+sandra.howard@datainc.org,Okta,Super Admin,2024-08-22
+sandra.howard@datainc.org,Jira,Project Lead,2023-10-03
+christinahenry@datainc.org,Notion,Can Edit,2025-12-15
+ralph.meyer@softworks.com,CircleCI,Admin,2026-03-16
+ralph.meyer@softworks.com,Datadog,Read-only,2025-12-19
+ralph.meyer@softworks.com,Linear,Admin,2025-09-17
+ralph.meyer@softworks.com,GitHub,Read-only,2025-05-24
+julia.fox@startupxyz.com,Zendesk,Read-only,2025-11-30
+julia.fox@startupxyz.com,Notion,Can View,2025-10-05
+julia.fox@startupxyz.com,CircleCI,Admin,2024-04-21
+julia.fox@startupxyz.com,HubSpot,User,2024-02-01
+julia.fox@startupxyz.com,Confluence,Admin,2023-08-31
+george_gomez@startupxyz.com,Tableau,Site Admin,2024-02-29
+rachel.johnson@acme.org,Snowflake,SYSADMIN,2023-01-24
+rachel.johnson@acme.org,Zoom,Basic,2024-02-17
+rachel.johnson@acme.org,GitHub,Read-only,2024-06-05
+rachel.johnson@acme.org,Zendesk,Admin,2024-09-22
+rachel.johnson@acme.org,HubSpot,User,2025-11-03
+joe.fox@devteam.io,Zendesk,Read-only,2026-03-11
+joe.fox@devteam.io,Salesforce,Admin,2023-12-26
+joe.fox@devteam.io,AWS,PowerUser,2024-11-07
+joe.fox@devteam.io,Zoom,Member,2025-09-08
+joe.fox@devteam.io,CircleCI,Contributor,2023-03-14
+andrew.holmes@company.com,Kubernetes,view,2026-01-04
+andrew.holmes@company.com,Confluence,Read-only,2025-08-05
+charlotte_mendoza@globalfirm.com,GitHub,Admin,2024-03-02
+charlotte_mendoza@globalfirm.com,CircleCI,Viewer,2024-11-10
+charlotte_mendoza@globalfirm.com,Figma,Editor,2023-05-16
+charlotte_mendoza@globalfirm.com,Zendesk,Agent,2024-07-28
+kelly.west@enterprise.net,Zendesk,Read-only,2025-12-30
+jackbennett@enterprise.net,Linear,Admin,2023-08-28
+jackbennett@enterprise.net,Okta,Read-only,2024-10-06
+albert.perez@company.com,Notion,Can View,2023-06-27
+joshuahunt@company.com,PagerDuty,Responder,2025-12-11
+joshuahunt@company.com,HubSpot,User,2023-12-25
+joshuahunt@company.com,Tableau,Site Admin,2025-02-05
+joshuahunt@company.com,Figma,Admin,2024-02-18
+christophergomez@bigco.com,Tableau,Site Admin,2025-09-15
+nathan_murray@datainc.org,Confluence,Read-only,2023-10-21
+nathan_murray@datainc.org,Datadog,Admin,2025-11-23
+nathan_murray@datainc.org,Zendesk,Agent,2024-02-25
+nathan_murray@datainc.org,Kubernetes,cluster-admin,2025-07-29
+nathan_murray@datainc.org,Figma,Editor,2025-12-05
+adamgomez@globalfirm.com,Salesforce,Standard User,2023-04-01
+sandra.foster@devteam.io,Jira,Read-only,2023-02-16
+sandra.foster@devteam.io,Zendesk,Light Agent,2024-03-05
+sandra.foster@devteam.io,Tableau,Explorer,2024-02-15
+sandra.foster@devteam.io,GitHub,Write,2024-08-09
+sandra.foster@devteam.io,AWS,ReadOnly,2025-12-26
+larry_patel@datainc.org,Tableau,Creator,2023-11-19
+larry_patel@datainc.org,AWS,ReadOnly,2023-08-23
+larry_patel@datainc.org,Notion,Admin,2026-02-20
+austin.rice@startupxyz.com,AWS,ReadOnly,2023-10-17
+austin.rice@startupxyz.com,Datadog,Read-only,2024-08-03
+austin.rice@startupxyz.com,Sentry,Manager,2023-12-17
+austin.rice@startupxyz.com,HubSpot,Super Admin,2024-09-29
+austin.rice@startupxyz.com,Zendesk,Light Agent,2026-01-12
+jeffrey.fisher@datainc.org,GitHub,Admin,2023-08-05
+jeffrey.fisher@datainc.org,Confluence,Space Admin,2023-04-21
+jeffrey.fisher@datainc.org,Salesforce,Admin,2025-05-23
+jeffrey.fisher@datainc.org,Kubernetes,view,2024-01-02
+mary.evans@startupxyz.com,Linear,Admin,2025-12-28
+mary.evans@startupxyz.com,Tableau,Site Admin,2025-08-11
+mary.evans@startupxyz.com,HubSpot,Admin,2023-07-10
+mary.evans@startupxyz.com,Figma,Viewer,2025-08-17
+mary.evans@startupxyz.com,Zendesk,Admin,2025-07-22
+howard_scott@startupxyz.com,Tableau,Creator,2023-10-22
+howard_scott@startupxyz.com,Kubernetes,edit,2025-01-14
+howard_scott@startupxyz.com,PagerDuty,Manager,2024-01-11
+katherine_walker@company.com,Zendesk,Admin,2023-05-14
+katherine_walker@company.com,Tableau,Viewer,2023-08-20
+katherine_walker@company.com,Kubernetes,edit,2025-09-07
+charlotte.kim@acme.org,Slack,Admin,2025-04-10
+charlotte.kim@acme.org,Figma,Viewer,2023-08-08
+charlotte.kim@acme.org,HubSpot,User,2026-02-12
+charlotte.kim@acme.org,Confluence,Admin,2024-09-10
+heathercastillo@globalfirm.com,Tableau,Creator,2025-09-14
+heathercastillo@globalfirm.com,Okta,Help Desk Admin,2023-05-16
+heathercastillo@globalfirm.com,Snowflake,USERADMIN,2024-03-02
+heathercastillo@globalfirm.com,PagerDuty,Manager,2025-06-10
+heathercastillo@globalfirm.com,CircleCI,Viewer,2024-12-01
+alice.moreno@enterprise.net,PagerDuty,Manager,2024-10-28
+alice.moreno@enterprise.net,Slack,Admin,2025-06-30
+alice.moreno@enterprise.net,Jira,Write,2024-09-22
+alice.moreno@enterprise.net,Kubernetes,view,2023-05-23
+alice.moreno@enterprise.net,AWS,Admin,2025-02-15
+julie.hernandez@devteam.io,Kubernetes,admin,2023-10-12
+julie.hernandez@devteam.io,GitHub,Admin,2023-10-28
+julie.hernandez@devteam.io,Jira,Write,2025-07-16
+oliviamartin@enterprise.net,Figma,Viewer,2024-10-10
+oliviamartin@enterprise.net,Okta,Read-only,2026-03-13
+oliviamartin@enterprise.net,Tableau,Explorer,2025-06-09
+oliviamartin@enterprise.net,Datadog,Read-only,2024-12-06
+oliviamartin@enterprise.net,CircleCI,Admin,2023-01-17
+christinasimpson@devteam.io,CircleCI,Contributor,2026-01-29
+christinasimpson@devteam.io,Okta,Super Admin,2023-01-02
+christinasimpson@devteam.io,Confluence,Read-only,2023-08-13
+christinasimpson@devteam.io,Figma,Editor,2023-03-05
+christinasimpson@devteam.io,GitHub,Write,2025-06-03
+marie.jordan@startupxyz.com,Okta,Help Desk Admin,2026-01-21
+marie.jordan@startupxyz.com,Zendesk,Agent,2023-12-22
+marie.jordan@startupxyz.com,Zoom,Member,2023-10-12
+marie.jordan@startupxyz.com,Sentry,Manager,2026-02-11
+marie.jordan@startupxyz.com,CircleCI,Contributor,2025-01-07
+joyce.garcia@enterprise.net,Confluence,Admin,2023-05-27
+joyce.garcia@enterprise.net,Figma,Viewer,2023-02-02
+joyce.garcia@enterprise.net,Zoom,Admin,2025-09-23
+joyce.garcia@enterprise.net,Sentry,Billing,2023-10-06
+willie.cole@enterprise.net,Confluence,Space Admin,2025-07-22
+lauren_ramirez@globalfirm.com,Snowflake,Read-only,2025-02-26
+lauren_ramirez@globalfirm.com,Slack,Guest,2024-04-07
+lauren_ramirez@globalfirm.com,Tableau,Creator,2025-05-19
+lauren_ramirez@globalfirm.com,CircleCI,Viewer,2023-01-16
+lauren_ramirez@globalfirm.com,Zoom,Basic,2025-10-17
+jordan.henderson@softworks.com,CircleCI,Contributor,2026-01-23
+jordan.henderson@softworks.com,Notion,Can Edit,2023-03-10
+julie.bennett@enterprise.net,Linear,Member,2025-01-24
+christinebaker@techcorp.io,Linear,Member,2023-06-13
+loganrobinson@softworks.com,CircleCI,Contributor,2025-11-24
+loganrobinson@softworks.com,Notion,Admin,2025-12-07
+deborahsanders@enterprise.net,Jira,Admin,2024-12-04
+deborahsanders@enterprise.net,PagerDuty,Admin,2025-08-18
+deborahsanders@enterprise.net,Kubernetes,view,2025-11-15
+deborahsanders@enterprise.net,Zoom,Member,2026-03-21
+deborahsanders@enterprise.net,Figma,Viewer,2024-11-09
+denise.nguyen@globalfirm.com,HubSpot,Super Admin,2024-09-14
+denise.nguyen@globalfirm.com,Figma,Viewer,2026-02-28
+denise.nguyen@globalfirm.com,Linear,Member,2023-05-06
+denise.nguyen@globalfirm.com,Slack,Multi-channel Guest,2026-03-30
+emily.cooper@globalfirm.com,Linear,Viewer,2024-08-20
+emily.cooper@globalfirm.com,GitHub,Admin,2024-08-10
+dylan.flores@techcorp.io,Jira,Read-only,2024-05-31
+dylan.flores@techcorp.io,Confluence,Write,2024-07-29
+dylan.flores@techcorp.io,CircleCI,Contributor,2024-06-10
+dylan.flores@techcorp.io,Zoom,Admin,2023-08-17
+gabrielmarshall@bigco.com,Slack,Full Member,2024-06-19
+gabrielmarshall@bigco.com,Linear,Viewer,2024-04-28
+gabrielmarshall@bigco.com,Confluence,Space Admin,2024-01-06
+gabrielmarshall@bigco.com,Tableau,Site Admin,2024-12-03
+gabrielmarshall@bigco.com,HubSpot,Super Admin,2023-10-25
+carlosjimenez@bigco.com,Confluence,Space Admin,2023-12-09
+carlosjimenez@bigco.com,Kubernetes,admin,2026-03-29
+carlosjimenez@bigco.com,Snowflake,USERADMIN,2023-04-22
+carlosjimenez@bigco.com,Okta,Read-only,2023-08-26
+carlosjimenez@bigco.com,PagerDuty,Admin,2023-12-10
+joe_meyer@datainc.org,Okta,Admin,2025-02-16
+joe_meyer@datainc.org,Kubernetes,view,2025-08-29
+joe_meyer@datainc.org,Figma,Editor,2023-10-25
+joe_meyer@datainc.org,Linear,Viewer,2025-06-09
+gabriel_gray@acme.org,Figma,Editor,2025-02-21
+sarahgibson@bigco.com,CircleCI,Viewer,2024-12-25
+sarahgibson@bigco.com,GitHub,Maintain,2024-07-12
+sarahgibson@bigco.com,AWS,ReadOnly,2024-07-07
+nicole.kelly@datainc.org,AWS,BillingOnly,2024-05-10
+nicole.kelly@datainc.org,Notion,Full Access,2025-11-30
+nicole.kelly@datainc.org,Okta,Read-only,2024-01-04
+alexander_harrison@techcorp.io,Sentry,Owner,2023-01-25
+alexander_harrison@techcorp.io,Salesforce,Manager,2023-07-20
+alexander_harrison@techcorp.io,Linear,Viewer,2023-08-01
+kyle.griffin@company.com,HubSpot,Admin,2023-03-11
+kyle.griffin@company.com,PagerDuty,Admin,2023-07-08
+kyle.griffin@company.com,Figma,Admin,2024-03-20
+kyle.griffin@company.com,Notion,Admin,2023-09-03
+jackcox@techcorp.io,Zoom,Admin,2025-02-08
+nancydixon@datainc.org,Slack,Multi-channel Guest,2023-06-05
+nancydixon@datainc.org,AWS,BillingOnly,2024-07-20
+nancydixon@datainc.org,Zoom,Member,2024-10-24
+nancydixon@datainc.org,Notion,Can Edit,2023-11-28
+nancydixon@datainc.org,Figma,Admin,2024-07-21
+jerryhayes@datainc.org,Okta,Help Desk Admin,2024-11-12
+kaylahernandez@bigco.com,Notion,Can Edit,2023-12-31
+juancarter@enterprise.net,Jira,Write,2025-10-04
+juancarter@enterprise.net,Kubernetes,cluster-admin,2023-10-22
+juancarter@enterprise.net,Datadog,Read-only,2025-06-02
+juancarter@enterprise.net,Okta,Admin,2023-08-06
+megan.mcdonald@acme.org,Notion,Admin,2026-03-16
+megan.mcdonald@acme.org,AWS,ReadOnly,2025-07-02
+megan.mcdonald@acme.org,GitHub,Admin,2025-10-16
+megan.mcdonald@acme.org,Jira,Write,2023-01-02
+evelynclark@enterprise.net,Okta,Read-only,2023-11-07
+lisa.harrison@acme.org,Okta,Help Desk Admin,2025-09-06
+lisa.harrison@acme.org,Linear,Member,2025-04-07
+lisa.harrison@acme.org,Salesforce,Admin,2026-01-11
+amy_daniels@bigco.com,Salesforce,Manager,2023-09-06
+amy_daniels@bigco.com,Okta,Read-only,2024-11-13
+austin.alvarez@datainc.org,Okta,Read-only,2025-12-30
+austin.alvarez@datainc.org,GitHub,Read-only,2023-06-14
+austin.alvarez@datainc.org,Jira,Project Lead,2024-08-16
+janet_ortiz@startupxyz.com,Slack,Admin,2025-02-25
+janet_ortiz@startupxyz.com,Sentry,Manager,2024-09-04
+jose.myers@datainc.org,AWS,BillingOnly,2024-01-24
+jose.myers@datainc.org,HubSpot,Admin,2023-03-15
+jose.myers@datainc.org,Kubernetes,admin,2023-02-21
+jose.myers@datainc.org,Jira,Write,2025-09-28
+abigail.boyd@enterprise.net,Jira,Project Lead,2023-02-03
+abigail.boyd@enterprise.net,Sentry,Owner,2024-11-25
+abigail.boyd@enterprise.net,Figma,Admin,2024-11-22
+abigail.boyd@enterprise.net,Kubernetes,cluster-admin,2025-04-10
+raymondharris@softworks.com,Datadog,Read-only,2025-12-07
+jerryward@startupxyz.com,Sentry,Owner,2023-10-17
+jerryward@startupxyz.com,Confluence,Space Admin,2023-02-09
+jerryward@startupxyz.com,PagerDuty,Manager,2023-04-04
+jerryward@startupxyz.com,Jira,Write,2023-09-25
+wayne_hunter@acme.org,Slack,Admin,2024-09-21
+christopher_porter@acme.org,Tableau,Creator,2023-05-11
+helen.warren@devteam.io,AWS,BillingOnly,2024-03-27
+albert_daniels@techcorp.io,Datadog,Standard,2024-11-21
+alice.jenkins@enterprise.net,Zendesk,Light Agent,2024-03-12
+alice.jenkins@enterprise.net,AWS,Admin,2023-12-22
+alice.jenkins@enterprise.net,Sentry,Member,2023-05-10
+alice.jenkins@enterprise.net,Confluence,Admin,2024-07-14
+theresa.fernandez@softworks.com,Snowflake,USERADMIN,2026-02-07
+theresa.fernandez@softworks.com,Slack,Full Member,2025-06-17
+denisemoreno@devteam.io,Linear,Admin,2023-07-24
+denisemoreno@devteam.io,GitHub,Maintain,2023-11-20
+patrick_jones@enterprise.net,Kubernetes,cluster-admin,2023-01-14
+george_edwards@enterprise.net,Slack,Admin,2024-08-04
+deborah.flores@acme.org,Kubernetes,edit,2025-12-07
+deborah.flores@acme.org,Confluence,Space Admin,2025-04-23
+deborah.flores@acme.org,Datadog,Admin,2023-12-24
+deborah.flores@acme.org,Linear,Viewer,2023-03-19
+karenrichardson@techcorp.io,Slack,Multi-channel Guest,2023-01-10
+karenrichardson@techcorp.io,Kubernetes,admin,2024-01-29
+karenrichardson@techcorp.io,Jira,Admin,2025-12-21
+karenrichardson@techcorp.io,Figma,Admin,2025-01-11
+karenrichardson@techcorp.io,HubSpot,Admin,2025-08-08
+noahwoods@company.com,Notion,Full Access,2023-08-19
+noahwoods@company.com,GitHub,Write,2025-08-29
+gregoryhunt@acme.org,Slack,Guest,2024-08-06
+gregoryhunt@acme.org,Zoom,Admin,2025-06-09
+gregoryhunt@acme.org,GitHub,Read-only,2024-11-15
+gregoryhunt@acme.org,Sentry,Billing,2023-03-30
+dennis.flores@acme.org,GitHub,Write,2023-11-20
+dianapalmer@acme.org,Kubernetes,cluster-admin,2023-05-26
+douglas_lopez@devteam.io,Tableau,Explorer,2025-05-08
+douglas_lopez@devteam.io,Linear,Admin,2024-10-29
+marilyn_payne@globalfirm.com,AWS,PowerUser,2023-07-20
+marilyn_payne@globalfirm.com,Zendesk,Agent,2025-04-24
+bruce.ward@bigco.com,Okta,Super Admin,2025-08-22
+bruce.ward@bigco.com,PagerDuty,Manager,2023-04-22
+arthur_cook@startupxyz.com,Confluence,Space Admin,2025-02-03
+arthur_cook@startupxyz.com,Datadog,Admin,2025-07-26
+arthur_cook@startupxyz.com,Tableau,Creator,2025-01-04
+arthur_cook@startupxyz.com,Slack,Guest,2024-02-19
+deborah_russell@datainc.org,Confluence,Read-only,2023-10-07
+deborah_russell@datainc.org,GitHub,Admin,2025-08-11
+deborah_russell@datainc.org,Linear,Member,2025-05-06
+kyleward@devteam.io,Zendesk,Light Agent,2023-11-18
+kyleward@devteam.io,PagerDuty,Responder,2026-03-29
+ann.reynolds@acme.org,PagerDuty,Responder,2025-08-27
+ann.reynolds@acme.org,Jira,Project Lead,2024-07-25
+ann.reynolds@acme.org,Snowflake,ACCOUNTADMIN,2025-05-26
+ann.reynolds@acme.org,CircleCI,Viewer,2024-05-20
+ann.reynolds@acme.org,Kubernetes,admin,2024-11-01
+dylan.scott@startupxyz.com,Linear,Member,2023-04-01
+dylan.scott@startupxyz.com,PagerDuty,Admin,2025-08-21
+dylan.scott@startupxyz.com,Confluence,Admin,2025-05-21
+dylan.scott@startupxyz.com,Salesforce,Manager,2025-09-08
+alanstevens@enterprise.net,Tableau,Viewer,2024-05-07
+anthony.stephens@softworks.com,Sentry,Owner,2025-04-12
+larry_perez@acme.org,Confluence,Read-only,2024-05-04
+larry_perez@acme.org,HubSpot,Super Admin,2023-02-02
+evelyn_kennedy@acme.org,Figma,Editor,2025-08-07
+evelyn_kennedy@acme.org,Slack,Full Member,2025-04-10
+evelyn_kennedy@acme.org,Tableau,Creator,2025-01-28
+evelyn_kennedy@acme.org,Salesforce,Manager,2023-01-03
+nancy_stewart@bigco.com,Okta,Read-only,2025-12-23
+michael_jordan@company.com,Figma,Editor,2024-07-06
+terry_ortiz@globalfirm.com,Sentry,Owner,2025-11-20
+terry_ortiz@globalfirm.com,Linear,Viewer,2025-01-15
+terry_ortiz@globalfirm.com,Datadog,Admin,2023-08-16
+terry_ortiz@globalfirm.com,Jira,Project Lead,2025-01-18
+terry_ortiz@globalfirm.com,Zendesk,Read-only,2023-03-25
+christopher.ortiz@globalfirm.com,HubSpot,Super Admin,2026-02-22
+christopher.ortiz@globalfirm.com,Slack,Full Member,2023-10-11
+christopher.ortiz@globalfirm.com,Sentry,Member,2024-05-03
+samantha.sanchez@enterprise.net,AWS,ReadOnly,2024-07-01
+samantha.sanchez@enterprise.net,Kubernetes,view,2024-07-21
+samantha.sanchez@enterprise.net,Datadog,Admin,2023-05-10
+samantha.sanchez@enterprise.net,PagerDuty,Observer,2024-12-08
+samantha.sanchez@enterprise.net,Zendesk,Read-only,2025-09-22
+kimberly_martinez@startupxyz.com,CircleCI,Viewer,2025-01-23
+kimberly_martinez@startupxyz.com,AWS,Admin,2024-01-21
+kimberly_martinez@startupxyz.com,Kubernetes,view,2023-06-28
+kimberly_martinez@startupxyz.com,Figma,Admin,2025-03-11
+kimberly_martinez@startupxyz.com,Tableau,Creator,2024-08-13
+vincent_scott@bigco.com,AWS,PowerUser,2024-07-19
+grace.johnson@techcorp.io,Confluence,Space Admin,2023-11-05
+angelacollins@acme.org,CircleCI,Contributor,2025-05-03
+angelacollins@acme.org,Salesforce,Read-only,2025-08-28
+bobby_romero@softworks.com,Snowflake,USERADMIN,2024-01-23
+bobby_romero@softworks.com,Tableau,Site Admin,2023-02-15
+bobby_romero@softworks.com,Salesforce,Read-only,2025-11-30
+mark_cox@globalfirm.com,Snowflake,USERADMIN,2025-09-22
+mark_cox@globalfirm.com,Linear,Viewer,2025-12-21
+mark_cox@globalfirm.com,Zendesk,Read-only,2025-07-26
+ashley_gonzalez@globalfirm.com,Linear,Admin,2024-06-16
+ashley_gonzalez@globalfirm.com,Confluence,Write,2025-09-18
+ashley_gonzalez@globalfirm.com,Figma,Editor,2024-08-13
+marie.palmer@bigco.com,Confluence,Read-only,2024-08-05
+markowens@datainc.org,Slack,Full Member,2023-12-26
+markowens@datainc.org,Zoom,Basic,2023-11-11
+markowens@datainc.org,Sentry,Manager,2024-05-02
+markowens@datainc.org,Figma,Admin,2023-03-26
+robertblack@softworks.com,Linear,Member,2025-01-27
+robertblack@softworks.com,Confluence,Write,2024-02-25
+robertblack@softworks.com,Tableau,Site Admin,2024-10-11
+kathleen_gardner@acme.org,Confluence,Write,2025-12-28
+kathleen_gardner@acme.org,HubSpot,User,2023-09-06
+kathleen_gardner@acme.org,Tableau,Site Admin,2025-04-08
+christina_smith@datainc.org,Confluence,Admin,2026-01-23
+christina_smith@datainc.org,Tableau,Explorer,2024-08-28
+christina_smith@datainc.org,Zendesk,Read-only,2024-08-16
+christina_smith@datainc.org,Zoom,Basic,2023-10-29
+roymoreno@techcorp.io,Tableau,Creator,2026-02-02
+roymoreno@techcorp.io,Zendesk,Admin,2024-09-22
+roymoreno@techcorp.io,AWS,Admin,2025-04-02
+roymoreno@techcorp.io,Kubernetes,admin,2025-07-02
+roymoreno@techcorp.io,GitHub,Read-only,2023-07-09
+patrickmoore@softworks.com,GitHub,Write,2024-07-23
+patrickmoore@softworks.com,Datadog,Admin,2023-02-16
+patrickmoore@softworks.com,CircleCI,Admin,2026-01-07
+frances.harrison@softworks.com,Jira,Project Lead,2024-10-12
+frances.harrison@softworks.com,CircleCI,Viewer,2025-11-13
+frances.harrison@softworks.com,Okta,Super Admin,2025-01-09
+frances.harrison@softworks.com,Datadog,Standard,2023-10-30
+dianegibson@company.com,HubSpot,User,2024-12-07
+dianegibson@company.com,Okta,Read-only,2024-09-22
+dianegibson@company.com,Zoom,Member,2026-02-22
+dianegibson@company.com,Salesforce,Admin,2024-03-17
+dianeortiz@startupxyz.com,Snowflake,Read-only,2025-04-28
+dianeortiz@startupxyz.com,Tableau,Creator,2023-06-26
+dianeortiz@startupxyz.com,Figma,Admin,2024-03-01
+dianeortiz@startupxyz.com,Slack,Guest,2025-08-30
+robert_morales@techcorp.io,Zendesk,Read-only,2024-07-13
+robert_morales@techcorp.io,Jira,Project Lead,2023-12-25
+robert_morales@techcorp.io,Okta,Help Desk Admin,2026-03-09
+robert_morales@techcorp.io,Linear,Admin,2024-02-13
+robert_morales@techcorp.io,Salesforce,Read-only,2025-02-20
+kathleenfox@techcorp.io,Sentry,Member,2024-09-14
+kathleenfox@techcorp.io,Kubernetes,view,2026-02-19
+kathleenfox@techcorp.io,GitHub,Maintain,2024-04-04
+philip.price@acme.org,Salesforce,Read-only,2024-06-21
+alexanderwashington@enterprise.net,Kubernetes,view,2024-01-03
+alexanderwashington@enterprise.net,AWS,BillingOnly,2024-05-16
+alexanderwashington@enterprise.net,Figma,Admin,2023-09-02
+briannichols@bigco.com,Kubernetes,view,2026-03-04
+briannichols@bigco.com,Jira,Project Lead,2024-06-12
+briannichols@bigco.com,HubSpot,View Only,2023-09-02
+ethan.black@acme.org,CircleCI,Contributor,2023-11-30
+ethan.black@acme.org,Linear,Viewer,2023-04-30
+ethan.black@acme.org,Salesforce,Read-only,2024-10-16
+thomas.gardner@bigco.com,Confluence,Read-only,2025-01-09
+thomas.gardner@bigco.com,HubSpot,View Only,2024-12-30
+thomas.gardner@bigco.com,Slack,Admin,2024-08-16
+thomas.gardner@bigco.com,GitHub,Read-only,2025-12-20
+emma.phillips@company.com,CircleCI,Admin,2024-01-11
+davidgray@startupxyz.com,Zoom,Admin,2026-01-18
+julie_washington@bigco.com,Zendesk,Light Agent,2023-07-16
+julie_washington@bigco.com,Figma,Viewer,2024-12-21
+julie_washington@bigco.com,Notion,Full Access,2023-01-27
+barbara_boyd@globalfirm.com,CircleCI,Contributor,2025-09-20
+barbara_boyd@globalfirm.com,Figma,Editor,2024-11-27

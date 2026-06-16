@@ -1,0 +1,16 @@
+app = "entitlements-bot"   # change this to your chosen app name
+primary_region = "iad"     # US East — change to "lhr" (London), "syd" (Sydney) etc.
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  LOG_LEVEL = "info"
+
+# No [http_service] block — this is a background worker, not a web server.
+# Fly will keep it running but won't expose any ports.
+
+[[vm]]
+  memory = "256mb"       # well within the free tier (256MB included)
+  cpu_kind = "shared"
+  cpus = 1

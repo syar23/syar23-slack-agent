@@ -13,7 +13,7 @@ log = logging.getLogger(__name__)
 SFTP_HOST   = os.environ["SFTP_HOST"]
 SFTP_USER   = os.environ["SFTP_USER"]
 SFTP_PASS   = os.environ["SFTP_PASS"]
-SFTP_PATH   = f"/uploads/entitlements_{date.today()}.csv"
+SFTP_PATH   = f"/entitlements.csv"
 
 SUPABASE_URL = os.environ["SUPABASE_URL"]
 SUPABASE_KEY = os.environ["SUPABASE_SERVICE_KEY"]
@@ -23,8 +23,14 @@ def fetch_csv_from_sftp() -> list[dict]:
     log.info("Connecting to SFTP %s ...", SFTP_HOST)
     ssh = paramiko.SSHClient()
     ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
-    ssh.connect(SFTP_HOST, username=SFTP_USER, password=SFTP_PASS)
-
+    ssh.connect(
+    SFTP_HOST,
+    username=SFTP_USER,
+    password=SFTP_PASS,
+    look_for_keys=False,
+    allow_agent=False
+)
+    
     sftp = ssh.open_sftp()
     buf  = io.BytesIO()
     log.info("Downloading %s ...", SFTP_PATH)
